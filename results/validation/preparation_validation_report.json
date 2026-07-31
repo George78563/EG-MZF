@@ -1,0 +1,772 @@
+{
+  "status": "passed",
+  "models_called": false,
+  "validation_sources": [
+    "original MELP HDF5",
+    "prepared ZETA HDF5",
+    "fusion HDF5",
+    "task split CSV files"
+  ],
+  "tasks": [
+    {
+      "task": "super_class",
+      "status": "passed",
+      "fusion_file": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\super_class\\fusion_data.h5",
+      "total_samples": 21388,
+      "split_counts": {
+        "train": 17084,
+        "val": 2146,
+        "test": 2158
+      },
+      "n_classes": 5,
+      "class_names": [
+        "HYP",
+        "NORM",
+        "MI",
+        "CD",
+        "STTC"
+      ],
+      "duplicate_ids": 0,
+      "missing_melp_ids": 0,
+      "missing_zeta_ids": 0,
+      "csv_id_split_label_validation": "passed",
+      "melp_embedding_exact": {
+        "global": true,
+        "global_max_absolute_error": 0.0,
+        "beat": true,
+        "beat_max_absolute_error": 0.0
+      },
+      "zeta_exact": {
+        "possibility_scores": true,
+        "possibility_scores_max_absolute_error": 0.0,
+        "ecg_embedding": true,
+        "ecg_embedding_max_absolute_error": 0.0,
+        "evidence": {
+          "zeta_raw_positive_similarities": true,
+          "zeta_raw_negative_similarities": true,
+          "zeta_pairwise_positive_probabilities": true
+        },
+        "evidence_max_absolute_error": {
+          "zeta_raw_positive_similarities": 0.0,
+          "zeta_raw_negative_similarities": 0.0,
+          "zeta_pairwise_positive_probabilities": 0.0
+        }
+      },
+      "evidence_score_max_absolute_error": 0.0,
+      "finite": {
+        "melp_global_embedding": true,
+        "melp_beat_embedding": true,
+        "zeta_possibility_scores": true,
+        "zeta_ecg_embedding": true,
+        "zeta_raw_positive_similarities": true,
+        "zeta_raw_negative_similarities": true,
+        "zeta_pairwise_positive_probabilities": true
+      },
+      "test_class_positive_and_negative_support": {
+        "HYP": true,
+        "NORM": true,
+        "MI": true,
+        "CD": true,
+        "STTC": true
+      },
+      "fields": {
+        "class_names": {
+          "shape": [
+            5
+          ],
+          "dtype": "object"
+        },
+        "ecg_id": {
+          "shape": [
+            21388
+          ],
+          "dtype": "int64"
+        },
+        "filename_hr": {
+          "shape": [
+            21388
+          ],
+          "dtype": "object"
+        },
+        "labels": {
+          "shape": [
+            21388,
+            5
+          ],
+          "dtype": "uint8"
+        },
+        "melp_beat_embedding": {
+          "shape": [
+            21388,
+            14,
+            256
+          ],
+          "dtype": "float32"
+        },
+        "melp_global_embedding": {
+          "shape": [
+            21388,
+            256
+          ],
+          "dtype": "float32"
+        },
+        "melp_token_embedding_available": {
+          "shape": [],
+          "dtype": "bool"
+        },
+        "patient_id": {
+          "shape": [
+            21388
+          ],
+          "dtype": "int64"
+        },
+        "split": {
+          "shape": [
+            21388
+          ],
+          "dtype": "object"
+        },
+        "zeta_ecg_embedding": {
+          "shape": [
+            21388,
+            768
+          ],
+          "dtype": "float32"
+        },
+        "zeta_evidence_mask": {
+          "shape": [
+            5,
+            5
+          ],
+          "dtype": "bool"
+        },
+        "zeta_observation_pair_count": {
+          "shape": [
+            5
+          ],
+          "dtype": "int16"
+        },
+        "zeta_pairwise_positive_probabilities": {
+          "shape": [
+            21388,
+            5,
+            5
+          ],
+          "dtype": "float32"
+        },
+        "zeta_possibility_scores": {
+          "shape": [
+            21388,
+            5
+          ],
+          "dtype": "float32"
+        },
+        "zeta_raw_negative_similarities": {
+          "shape": [
+            21388,
+            5,
+            5
+          ],
+          "dtype": "float32"
+        },
+        "zeta_raw_positive_similarities": {
+          "shape": [
+            21388,
+            5,
+            5
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "task": "rhythm",
+      "status": "passed",
+      "fusion_file": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\rhythm\\fusion_data.h5",
+      "total_samples": 21030,
+      "split_counts": {
+        "train": 16832,
+        "val": 2100,
+        "test": 2098
+      },
+      "n_classes": 12,
+      "class_names": [
+        "SVARR",
+        "BIGU",
+        "STACH",
+        "SARRH",
+        "SBRAD",
+        "TRIGU",
+        "AFIB",
+        "SR",
+        "SVTAC",
+        "PSVT",
+        "AFLT",
+        "PACE"
+      ],
+      "duplicate_ids": 0,
+      "missing_melp_ids": 0,
+      "missing_zeta_ids": 0,
+      "csv_id_split_label_validation": "passed",
+      "melp_embedding_exact": {
+        "global": true,
+        "global_max_absolute_error": 0.0,
+        "beat": true,
+        "beat_max_absolute_error": 0.0
+      },
+      "zeta_exact": {
+        "possibility_scores": true,
+        "possibility_scores_max_absolute_error": 0.0,
+        "ecg_embedding": true,
+        "ecg_embedding_max_absolute_error": 0.0,
+        "evidence": {
+          "zeta_raw_positive_similarities": true,
+          "zeta_raw_negative_similarities": true,
+          "zeta_pairwise_positive_probabilities": true
+        },
+        "evidence_max_absolute_error": {
+          "zeta_raw_positive_similarities": 0.0,
+          "zeta_raw_negative_similarities": 0.0,
+          "zeta_pairwise_positive_probabilities": 0.0
+        }
+      },
+      "evidence_score_max_absolute_error": 0.0,
+      "finite": {
+        "melp_global_embedding": true,
+        "melp_beat_embedding": true,
+        "zeta_possibility_scores": true,
+        "zeta_ecg_embedding": true,
+        "zeta_raw_positive_similarities": true,
+        "zeta_raw_negative_similarities": true,
+        "zeta_pairwise_positive_probabilities": true
+      },
+      "test_class_positive_and_negative_support": {
+        "SVARR": true,
+        "BIGU": true,
+        "STACH": true,
+        "SARRH": true,
+        "SBRAD": true,
+        "TRIGU": true,
+        "AFIB": true,
+        "SR": true,
+        "SVTAC": true,
+        "PSVT": true,
+        "AFLT": true,
+        "PACE": true
+      },
+      "fields": {
+        "class_names": {
+          "shape": [
+            12
+          ],
+          "dtype": "object"
+        },
+        "ecg_id": {
+          "shape": [
+            21030
+          ],
+          "dtype": "int64"
+        },
+        "filename_hr": {
+          "shape": [
+            21030
+          ],
+          "dtype": "object"
+        },
+        "labels": {
+          "shape": [
+            21030,
+            12
+          ],
+          "dtype": "uint8"
+        },
+        "melp_beat_embedding": {
+          "shape": [
+            21030,
+            14,
+            256
+          ],
+          "dtype": "float32"
+        },
+        "melp_global_embedding": {
+          "shape": [
+            21030,
+            256
+          ],
+          "dtype": "float32"
+        },
+        "melp_token_embedding_available": {
+          "shape": [],
+          "dtype": "bool"
+        },
+        "patient_id": {
+          "shape": [
+            21030
+          ],
+          "dtype": "int64"
+        },
+        "split": {
+          "shape": [
+            21030
+          ],
+          "dtype": "object"
+        },
+        "zeta_ecg_embedding": {
+          "shape": [
+            21030,
+            768
+          ],
+          "dtype": "float32"
+        },
+        "zeta_evidence_mask": {
+          "shape": [
+            12,
+            5
+          ],
+          "dtype": "bool"
+        },
+        "zeta_observation_pair_count": {
+          "shape": [
+            12
+          ],
+          "dtype": "int16"
+        },
+        "zeta_pairwise_positive_probabilities": {
+          "shape": [
+            21030,
+            12,
+            5
+          ],
+          "dtype": "float32"
+        },
+        "zeta_possibility_scores": {
+          "shape": [
+            21030,
+            12
+          ],
+          "dtype": "float32"
+        },
+        "zeta_raw_negative_similarities": {
+          "shape": [
+            21030,
+            12,
+            5
+          ],
+          "dtype": "float32"
+        },
+        "zeta_raw_positive_similarities": {
+          "shape": [
+            21030,
+            12,
+            5
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "task": "form",
+      "status": "passed",
+      "fusion_file": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\form\\fusion_data.h5",
+      "total_samples": 8978,
+      "split_counts": {
+        "train": 7197,
+        "val": 901,
+        "test": 880
+      },
+      "n_classes": 19,
+      "class_names": [
+        "PAC",
+        "DIG",
+        "HVOLT",
+        "STD",
+        "LPR",
+        "QWAVE",
+        "VCLVH",
+        "NDT",
+        "TAB",
+        "LOWT",
+        "ABQRS",
+        "LNGQT",
+        "PRC(S)",
+        "NT",
+        "STE",
+        "NST",
+        "PVC",
+        "INVT",
+        "LVOLT"
+      ],
+      "duplicate_ids": 0,
+      "missing_melp_ids": 0,
+      "missing_zeta_ids": 0,
+      "csv_id_split_label_validation": "passed",
+      "melp_embedding_exact": {
+        "global": true,
+        "global_max_absolute_error": 0.0,
+        "beat": true,
+        "beat_max_absolute_error": 0.0
+      },
+      "zeta_exact": {
+        "possibility_scores": true,
+        "possibility_scores_max_absolute_error": 0.0,
+        "ecg_embedding": true,
+        "ecg_embedding_max_absolute_error": 0.0,
+        "evidence": {
+          "zeta_raw_positive_similarities": true,
+          "zeta_raw_negative_similarities": true,
+          "zeta_pairwise_positive_probabilities": true
+        },
+        "evidence_max_absolute_error": {
+          "zeta_raw_positive_similarities": 0.0,
+          "zeta_raw_negative_similarities": 0.0,
+          "zeta_pairwise_positive_probabilities": 0.0
+        }
+      },
+      "evidence_score_max_absolute_error": 0.0,
+      "finite": {
+        "melp_global_embedding": true,
+        "melp_beat_embedding": true,
+        "zeta_possibility_scores": true,
+        "zeta_ecg_embedding": true,
+        "zeta_raw_positive_similarities": true,
+        "zeta_raw_negative_similarities": true,
+        "zeta_pairwise_positive_probabilities": true
+      },
+      "test_class_positive_and_negative_support": {
+        "PAC": true,
+        "DIG": true,
+        "HVOLT": true,
+        "STD": true,
+        "LPR": true,
+        "QWAVE": true,
+        "VCLVH": true,
+        "NDT": true,
+        "TAB": true,
+        "LOWT": true,
+        "ABQRS": true,
+        "LNGQT": true,
+        "PRC(S)": true,
+        "NT": true,
+        "STE": true,
+        "NST": true,
+        "PVC": true,
+        "INVT": true,
+        "LVOLT": true
+      },
+      "fields": {
+        "class_names": {
+          "shape": [
+            19
+          ],
+          "dtype": "object"
+        },
+        "ecg_id": {
+          "shape": [
+            8978
+          ],
+          "dtype": "int64"
+        },
+        "filename_hr": {
+          "shape": [
+            8978
+          ],
+          "dtype": "object"
+        },
+        "labels": {
+          "shape": [
+            8978,
+            19
+          ],
+          "dtype": "uint8"
+        },
+        "melp_beat_embedding": {
+          "shape": [
+            8978,
+            14,
+            256
+          ],
+          "dtype": "float32"
+        },
+        "melp_global_embedding": {
+          "shape": [
+            8978,
+            256
+          ],
+          "dtype": "float32"
+        },
+        "melp_token_embedding_available": {
+          "shape": [],
+          "dtype": "bool"
+        },
+        "patient_id": {
+          "shape": [
+            8978
+          ],
+          "dtype": "int64"
+        },
+        "split": {
+          "shape": [
+            8978
+          ],
+          "dtype": "object"
+        },
+        "zeta_ecg_embedding": {
+          "shape": [
+            8978,
+            768
+          ],
+          "dtype": "float32"
+        },
+        "zeta_evidence_mask": {
+          "shape": [
+            19,
+            5
+          ],
+          "dtype": "bool"
+        },
+        "zeta_observation_pair_count": {
+          "shape": [
+            19
+          ],
+          "dtype": "int16"
+        },
+        "zeta_pairwise_positive_probabilities": {
+          "shape": [
+            8978,
+            19,
+            5
+          ],
+          "dtype": "float32"
+        },
+        "zeta_possibility_scores": {
+          "shape": [
+            8978,
+            19
+          ],
+          "dtype": "float32"
+        },
+        "zeta_raw_negative_similarities": {
+          "shape": [
+            8978,
+            19,
+            5
+          ],
+          "dtype": "float32"
+        },
+        "zeta_raw_positive_similarities": {
+          "shape": [
+            8978,
+            19,
+            5
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    {
+      "task": "sub_class_official22",
+      "status": "passed",
+      "fusion_file": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\sub_class_official22\\fusion_data.h5",
+      "total_samples": 21388,
+      "split_counts": {
+        "train": 17084,
+        "val": 2146,
+        "test": 2158
+      },
+      "n_classes": 22,
+      "class_names": [
+        "AMI",
+        "LAFB/LPFB",
+        "LVH",
+        "STTC",
+        "IMI",
+        "SEHYP",
+        "CRBBB",
+        "WPW",
+        "LAO/LAE",
+        "NORM",
+        "AVB",
+        "RAO/RAE",
+        "ISC",
+        "LMI",
+        "ISCI",
+        "NST",
+        "CLBBB",
+        "ILBBB",
+        "IRBBB",
+        "PMI",
+        "RVH",
+        "IVCD"
+      ],
+      "duplicate_ids": 0,
+      "missing_melp_ids": 0,
+      "missing_zeta_ids": 0,
+      "csv_id_split_label_validation": "passed",
+      "melp_embedding_exact": {
+        "global": true,
+        "global_max_absolute_error": 0.0,
+        "beat": true,
+        "beat_max_absolute_error": 0.0
+      },
+      "zeta_exact": {
+        "possibility_scores": true,
+        "possibility_scores_max_absolute_error": 0.0,
+        "ecg_embedding": true,
+        "ecg_embedding_max_absolute_error": 0.0,
+        "evidence": {
+          "zeta_raw_positive_similarities": true,
+          "zeta_raw_negative_similarities": true,
+          "zeta_pairwise_positive_probabilities": true
+        },
+        "evidence_max_absolute_error": {
+          "zeta_raw_positive_similarities": 0.0,
+          "zeta_raw_negative_similarities": 0.0,
+          "zeta_pairwise_positive_probabilities": 0.0
+        }
+      },
+      "evidence_score_max_absolute_error": 0.0,
+      "finite": {
+        "melp_global_embedding": true,
+        "melp_beat_embedding": true,
+        "zeta_possibility_scores": true,
+        "zeta_ecg_embedding": true,
+        "zeta_raw_positive_similarities": true,
+        "zeta_raw_negative_similarities": true,
+        "zeta_pairwise_positive_probabilities": true
+      },
+      "test_class_positive_and_negative_support": {
+        "AMI": true,
+        "LAFB/LPFB": true,
+        "LVH": true,
+        "STTC": true,
+        "IMI": true,
+        "SEHYP": true,
+        "CRBBB": true,
+        "WPW": true,
+        "LAO/LAE": true,
+        "NORM": true,
+        "AVB": true,
+        "RAO/RAE": true,
+        "ISC": true,
+        "LMI": true,
+        "ISCI": true,
+        "NST": true,
+        "CLBBB": true,
+        "ILBBB": true,
+        "IRBBB": true,
+        "PMI": true,
+        "RVH": true,
+        "IVCD": true
+      },
+      "fields": {
+        "class_names": {
+          "shape": [
+            22
+          ],
+          "dtype": "object"
+        },
+        "ecg_id": {
+          "shape": [
+            21388
+          ],
+          "dtype": "int64"
+        },
+        "filename_hr": {
+          "shape": [
+            21388
+          ],
+          "dtype": "object"
+        },
+        "labels": {
+          "shape": [
+            21388,
+            22
+          ],
+          "dtype": "uint8"
+        },
+        "melp_beat_embedding": {
+          "shape": [
+            21388,
+            14,
+            256
+          ],
+          "dtype": "float32"
+        },
+        "melp_global_embedding": {
+          "shape": [
+            21388,
+            256
+          ],
+          "dtype": "float32"
+        },
+        "melp_token_embedding_available": {
+          "shape": [],
+          "dtype": "bool"
+        },
+        "patient_id": {
+          "shape": [
+            21388
+          ],
+          "dtype": "int64"
+        },
+        "split": {
+          "shape": [
+            21388
+          ],
+          "dtype": "object"
+        },
+        "zeta_ecg_embedding": {
+          "shape": [
+            21388,
+            768
+          ],
+          "dtype": "float32"
+        },
+        "zeta_evidence_mask": {
+          "shape": [
+            22,
+            5
+          ],
+          "dtype": "bool"
+        },
+        "zeta_observation_pair_count": {
+          "shape": [
+            22
+          ],
+          "dtype": "int16"
+        },
+        "zeta_pairwise_positive_probabilities": {
+          "shape": [
+            21388,
+            22,
+            5
+          ],
+          "dtype": "float32"
+        },
+        "zeta_possibility_scores": {
+          "shape": [
+            21388,
+            22
+          ],
+          "dtype": "float32"
+        },
+        "zeta_raw_negative_similarities": {
+          "shape": [
+            21388,
+            22,
+            5
+          ],
+          "dtype": "float32"
+        },
+        "zeta_raw_positive_similarities": {
+          "shape": [
+            21388,
+            22,
+            5
+          ],
+          "dtype": "float32"
+        }
+      }
+    }
+  ]
+}

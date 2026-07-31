@@ -1,0 +1,11 @@
+seeds: 42,123,2026
+batch_size: 256
+max_epochs: 100
+baseline_learning_rate: 0.001
+evidence_learning_rate: 0.0003
+weight_decay: 0.0001
+baseline_patience: 10
+evidence_patience: 12
+selection_metric: validation_macro_auroc
+threshold_source: validation_per_class_max_f1
+test_evaluation_count: 1

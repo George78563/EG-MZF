@@ -1,0 +1,31 @@
+{
+  "iterations": 2000,
+  "seed": 2026,
+  "unit": "ECG sample row",
+  "paired": true,
+  "missing_class_resample_policy": "reject entire resample and draw again",
+  "ensemble": "arithmetic mean of three seed probabilities",
+  "p_value": "two-sided empirical bootstrap with +1 correction",
+  "diagnostics": {
+    "super_class": {
+      "accepted": 2000,
+      "rejected": 0,
+      "all_classes_required_in_each_resample": true
+    },
+    "rhythm": {
+      "accepted": 2000,
+      "rejected": 746,
+      "all_classes_required_in_each_resample": true
+    },
+    "form": {
+      "accepted": 2000,
+      "rejected": 1507,
+      "all_classes_required_in_each_resample": true
+    },
+    "sub_class_official22": {
+      "accepted": 2000,
+      "rejected": 714,
+      "all_classes_required_in_each_resample": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+task,class_name,positive_support,negative_support,auc
+super_class,HYP,262,1896,0.7239467581408832
+super_class,NORM,963,1195,0.7512119987660596
+super_class,MI,550,1608,0.7157779285391226
+super_class,CD,496,1662,0.7786079247700013
+super_class,STTC,521,1637,0.7783185617621298

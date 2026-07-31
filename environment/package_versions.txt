@@ -1,0 +1,12 @@
+Python 3.10.19
+PyTorch 2.11.0.dev20260129+cu128
+CUDA 12.8
+cuDNN 9.10.2
+Transformers 4.47.0
+NumPy 2.2.6
+pandas 2.3.3
+scikit-learn 1.7.2
+SciPy 1.15.2
+wfdb 4.3.0
+h5py 3.12.1
+matplotlib 3.10.8

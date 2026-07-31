@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "task": "super_class",
+  "model": "M1_melp_global",
+  "seed": 42,
+  "new_metrics": {
+    "AUROC_macro": 0.8995650271527168,
+    "AUPRC_macro": 0.7635478669192611,
+    "F1_macro": 0.7065696701453267,
+    "Accuracy_macro": 0.8612604263206671
+  },
+  "existing_linear_probe_metrics": {
+    "AUROC_macro": 0.8995650271527168,
+    "AUPRC_macro": 0.7635478669192611,
+    "F1_macro": 0.7065696701453267,
+    "Accuracy_macro": 0.8612604263206671
+  },
+  "differences": {
+    "AUROC_macro": 0.0,
+    "AUPRC_macro": 0.0,
+    "F1_macro": 0.0,
+    "Accuracy_macro": 0.0
+  },
+  "maximum_absolute_difference": 0.0,
+  "source": "D:\\programing files\\模型融合\\MELP-main\\outputs\\melp_linear_probe\\super_class\\seed_42\\summary_results.csv"
+}

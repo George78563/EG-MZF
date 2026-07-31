@@ -1,0 +1,287 @@
+{
+  "status": "passed",
+  "independent_of_models": true,
+  "tasks": [
+    {
+      "task": "super_class",
+      "status": "passed",
+      "prediction_file": "D:\\programing files\\模型融合\\fusion_preparation\\zeta_all_splits\\super_class\\zeta_all_splits.h5",
+      "prediction_sha256": "8EF5FF13ED7759CB253E6DD392E7C6253BC6E3C9DB0EE9FCBDB259D61B8738DE",
+      "evidence_file": "D:\\programing files\\模型融合\\fusion_preparation\\zeta_all_splits\\super_class\\evidence.h5",
+      "evidence_sha256": "2F27C258FE206FD8BA6C71501685B8D1C4BDB7AD7514B4E62D36CD2642C0B036",
+      "samples": 21388,
+      "split_counts": {
+        "train": 17084,
+        "val": 2146,
+        "test": 2158
+      },
+      "n_classes": 5,
+      "class_names": [
+        "HYP",
+        "NORM",
+        "MI",
+        "CD",
+        "STTC"
+      ],
+      "labels_shape": [
+        21388,
+        5
+      ],
+      "possibility_scores_shape": [
+        21388,
+        5
+      ],
+      "zeta_ecg_embedding_shape": [
+        21388,
+        768
+      ],
+      "evidence_shape": [
+        21388,
+        5,
+        5
+      ],
+      "completed": {
+        "score": true,
+        "embedding": true,
+        "evidence": true
+      },
+      "duplicate_ids": 0,
+      "missing_ids": 0,
+      "failed_samples": 0,
+      "score_range": [
+        0.4434058964252472,
+        0.5551515817642212
+      ],
+      "evidence_score_max_absolute_error": 0.0,
+      "aggregate_score_max_absolute_error": 0.0,
+      "csv_labels_exact": true,
+      "melp_labels_exact": true,
+      "melp_splits_exact": true,
+      "formal_test": {
+        "samples": 2158,
+        "possibility_score_max_absolute_error": 0.0,
+        "source_prediction_sha256": "628C8365A361B91740B66966BEFF450048AFB6E6EA149FBF018517CB3C5D73C6",
+        "source_evidence_sha256": "3629BF00FEFDB7906DDF81706ABB7F3681E140BCFDEABC075683F4370CC4D0CF"
+      }
+    },
+    {
+      "task": "rhythm",
+      "status": "passed",
+      "prediction_file": "D:\\programing files\\模型融合\\fusion_preparation\\zeta_all_splits\\rhythm\\zeta_all_splits.h5",
+      "prediction_sha256": "7B1735A922592A1D7346C0CB3D7C9E6C91D687BF611BC3BE6F15FF080EC63691",
+      "evidence_file": "D:\\programing files\\模型融合\\fusion_preparation\\zeta_all_splits\\rhythm\\evidence.h5",
+      "evidence_sha256": "4F390C7F632CBB1D04634914E1F934DADBC442EFEA05D037B3645DA7494FD496",
+      "samples": 21030,
+      "split_counts": {
+        "train": 16832,
+        "val": 2100,
+        "test": 2098
+      },
+      "n_classes": 12,
+      "class_names": [
+        "SVARR",
+        "BIGU",
+        "STACH",
+        "SARRH",
+        "SBRAD",
+        "TRIGU",
+        "AFIB",
+        "SR",
+        "SVTAC",
+        "PSVT",
+        "AFLT",
+        "PACE"
+      ],
+      "labels_shape": [
+        21030,
+        12
+      ],
+      "possibility_scores_shape": [
+        21030,
+        12
+      ],
+      "zeta_ecg_embedding_shape": [
+        21030,
+        768
+      ],
+      "evidence_shape": [
+        21030,
+        12,
+        5
+      ],
+      "completed": {
+        "score": true,
+        "embedding": true,
+        "evidence": true
+      },
+      "duplicate_ids": 0,
+      "missing_ids": 0,
+      "failed_samples": 0,
+      "score_range": [
+        0.43816709518432617,
+        0.5884331464767456
+      ],
+      "evidence_score_max_absolute_error": 0.0,
+      "aggregate_score_max_absolute_error": 0.0,
+      "csv_labels_exact": true,
+      "melp_labels_exact": true,
+      "melp_splits_exact": true,
+      "formal_test": {
+        "samples": 2098,
+        "possibility_score_max_absolute_error": 0.0,
+        "source_prediction_sha256": "86D8D8CB4B6E0A42BCC55DA466F01E3E002D488CB4123FBC5D165626CB84DAEB",
+        "source_evidence_sha256": "4A17ED7899DCC3A14202B0DB8F3FE16DAA945F082660566734A45B5230E59774"
+      }
+    },
+    {
+      "task": "form",
+      "status": "passed",
+      "prediction_file": "D:\\programing files\\模型融合\\fusion_preparation\\zeta_all_splits\\form\\zeta_all_splits.h5",
+      "prediction_sha256": "6D4D29B96C857E349A595C5C28C843AE37C0A5B1E58B5DD75BCBA0193B8E0D12",
+      "evidence_file": "D:\\programing files\\模型融合\\fusion_preparation\\zeta_all_splits\\form\\evidence.h5",
+      "evidence_sha256": "F0E86B83350195625B820DFDE2AB723C1C6F36A76546C17FD8B64BBCB9CA81FA",
+      "samples": 8978,
+      "split_counts": {
+        "train": 7197,
+        "val": 901,
+        "test": 880
+      },
+      "n_classes": 19,
+      "class_names": [
+        "PAC",
+        "DIG",
+        "HVOLT",
+        "STD",
+        "LPR",
+        "QWAVE",
+        "VCLVH",
+        "NDT",
+        "TAB",
+        "LOWT",
+        "ABQRS",
+        "LNGQT",
+        "PRC(S)",
+        "NT",
+        "STE",
+        "NST",
+        "PVC",
+        "INVT",
+        "LVOLT"
+      ],
+      "labels_shape": [
+        8978,
+        19
+      ],
+      "possibility_scores_shape": [
+        8978,
+        19
+      ],
+      "zeta_ecg_embedding_shape": [
+        8978,
+        768
+      ],
+      "evidence_shape": [
+        8978,
+        19,
+        5
+      ],
+      "completed": {
+        "score": true,
+        "embedding": true,
+        "evidence": true
+      },
+      "duplicate_ids": 0,
+      "missing_ids": 0,
+      "failed_samples": 0,
+      "score_range": [
+        0.4365565776824951,
+        0.5786083340644836
+      ],
+      "evidence_score_max_absolute_error": 0.0,
+      "aggregate_score_max_absolute_error": 0.0,
+      "csv_labels_exact": true,
+      "melp_labels_exact": true,
+      "melp_splits_exact": true,
+      "formal_test": {
+        "samples": 880,
+        "possibility_score_max_absolute_error": 0.0,
+        "source_prediction_sha256": "14154132AD50860928E0CEBAD0AF65F2BAFCE42F44DDAEB940879F84526F5164",
+        "source_evidence_sha256": "8B55B13D21FB168B6C809CCAE67A85D9282C95F30DC4401CC2FAD537A132905C"
+      }
+    },
+    {
+      "task": "sub_class_official22",
+      "status": "passed",
+      "prediction_file": "D:\\programing files\\模型融合\\fusion_preparation\\zeta_all_splits\\sub_class_official22\\zeta_all_splits.h5",
+      "prediction_sha256": "42F47242FD6C14F547D22285E830AE47B56B554971B200C5E060C58D66E9ECD0",
+      "evidence_file": "D:\\programing files\\模型融合\\fusion_preparation\\zeta_all_splits\\sub_class_official22\\evidence.h5",
+      "evidence_sha256": "13673E1881F77EC1F0AD51049C4E39CB2D94F966CE7FEF1F1E9AC303C900D7A7",
+      "samples": 21388,
+      "split_counts": {
+        "train": 17084,
+        "val": 2146,
+        "test": 2158
+      },
+      "n_classes": 22,
+      "class_names": [
+        "AMI",
+        "LAFB/LPFB",
+        "LVH",
+        "STTC",
+        "IMI",
+        "SEHYP",
+        "CRBBB",
+        "WPW",
+        "LAO/LAE",
+        "NORM",
+        "AVB",
+        "RAO/RAE",
+        "ISC",
+        "LMI",
+        "ISCI",
+        "NST",
+        "CLBBB",
+        "ILBBB",
+        "IRBBB",
+        "PMI",
+        "RVH",
+        "IVCD"
+      ],
+      "labels_shape": [
+        21388,
+        22
+      ],
+      "possibility_scores_shape": [
+        21388,
+        22
+      ],
+      "zeta_ecg_embedding_shape": [
+        21388,
+        768
+      ],
+      "evidence_shape": [
+        21388,
+        22,
+        5
+      ],
+      "completed": {
+        "score": true,
+        "embedding": true,
+        "evidence": true
+      },
+      "duplicate_ids": 0,
+      "missing_ids": 0,
+      "failed_samples": 0,
+      "score_range": [
+        0.4360097646713257,
+        0.5667600631713867
+      ],
+      "evidence_score_max_absolute_error": 0.0,
+      "aggregate_score_max_absolute_error": 0.0,
+      "csv_labels_exact": true,
+      "melp_labels_exact": true,
+      "melp_splits_exact": true,
+      "formal_test": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "PUBLICATION_PACKAGE_COMPLETE": true,
+  "verified_at": "2026-07-28T11:58:53.699014+08:00",
+  "models_called": false,
+  "training_executed": false,
+  "downloads_performed": [],
+  "packages_installed": [],
+  "checks": {
+    "required_files": {
+      "status": "passed",
+      "missing": []
+    },
+    "key_source_byte_identity": {
+      "results/main_tables/paper_table_main.csv": "6C73A68E14C8C71C8D66B53DCACD2AFDB87588CA3D78EA23E310654EB1C90856",
+      "results/ablations/paper_table_ablations.csv": "6BC481F105BF03AF89132F2DFB2C711111A3FF75B36DFE134F0618244F896CC8",
+      "results/bootstrap/bootstrap_comparisons.csv": "69AC616C7223A06EF0A294AE4241660D1E3898C0318BA6C033FDA7911CCB1C08",
+      "results/validation/fusion_validation_report.json": "BDC420319483F1966EE288E1349F3ABD02C88A1CE1FC30B53A1C9867579CDD81",
+      "results/final_report.md": "79A98A8FC6454AAFDDE5A92E40941D0D8B6A95B47427FE013363D3CAACCA32C3"
+    },
+    "all_recorded_copy_hashes": {
+      "checked": 80,
+      "mismatches": 0
+    },
+    "csv_json_readability": {
+      "csv_files": 48,
+      "json_files": 20
+    },
+    "python_syntax_imports_and_tests": {
+      "compiled_python_files": 45,
+      "imported_modules": [
+        "eg_mzf",
+        "eg_mzf.data.evidence",
+        "eg_mzf.fusion.models",
+        "eg_mzf.evaluation.metrics",
+        "eg_mzf.utils.paths",
+        "eg_mzf.cli"
+      ],
+      "test_output": "...........................................\n----------------------------------------------------------------------\nRan 43 tests in 0.389s\n\nOK\n",
+      "tests_run": 43,
+      "tests_successful": true,
+      "tests_deferred_completion_marker_only": false
+    },
+    "paper_results_and_assets": {
+      "main_result_rows": 32,
+      "latex_tables": 6,
+      "figure_stems": 5,
+      "figure_files": 10,
+      "readme_metrics_match": true,
+      "final_report_metrics_match": true
+    },
+    "public_surface_scan": {
+      "text_files_scanned": 76,
+      "hardcoded_local_path_findings": [],
+      "secret_or_token_findings": [],
+      "files_over_100_MiB": [],
+      "incomplete_files": [],
+      "note": "Byte-identical archived result reports may retain non-executable source provenance paths; executable code, configs, docs, and public entry surfaces contain no local absolute dependency."
+    },
+    "fusion_experiment_complete": true
+  }
+}

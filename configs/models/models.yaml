@@ -1,0 +1,13 @@
+M0: zeta_raw_zero_shot
+M1: melp_global_linear
+M2: melp_global_beat_mlp
+M3: zeta_score_supervised
+M4: simple_global_score_concatenation
+M5: global_beat_score_concatenation
+M6: evidence_gated_melp_zeta_fusion
+M7: dual_ecg_embedding
+A1: M6_without_beat
+A2: M6_fixed_gate_without_evidence_statistics
+A3: M6_without_gate
+A4: reuse_M2_without_zeta
+A5: M6_probability_only_gate

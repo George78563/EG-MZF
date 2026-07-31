@@ -1,0 +1,2 @@
+task,n_samples,n_classes,reproduced_macro_auc,paper_macro_auc,absolute_difference
+form,880,19,0.7605235682895924,0.739,0.021523568289592454

@@ -1,0 +1,2 @@
+task,n_samples,n_classes,reproduced_macro_auc,paper_macro_auc,absolute_difference
+rhythm,2098,12,0.91394251950222,0.902,0.011942519502220028

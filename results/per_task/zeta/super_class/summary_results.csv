@@ -1,0 +1,2 @@
+task,n_samples,n_classes,reproduced_macro_auc,paper_macro_auc,absolute_difference
+super_class,2158,5,0.7495726343956394,0.74,0.009572634395639379

@@ -1,0 +1,4 @@
+super_class: {train: 17084, val: 2146, test: 2158, classes: 5}
+rhythm: {train: 16832, val: 2100, test: 2098, classes: 12}
+form: {train: 7197, val: 901, test: 880, classes: 19}
+sub_class_official22: {train: 17084, val: 2146, test: 2158, classes: 22, excluded_class: ISCA}

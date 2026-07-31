@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-07-28T00:00:54.169629+08:00",
+  "experiment_name": "Supervised MELP-ZETA Evidence-Guided Fusion",
+  "method_description": "frozen-foundation-model feature fusion with supervised classification heads",
+  "not_zero_shot_fusion": true,
+  "environment": {
+    "conda": "melp_fusion",
+    "python": "3.10.19",
+    "python_executable": "D:\\programing files\\Anaconda\\envs\\melp_fusion\\python.exe",
+    "pytorch": "2.11.0.dev20260129+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2"
+  },
+  "new_packages_installed": [],
+  "downloads_performed": [],
+  "input_integrity": [
+    {
+      "task": "super_class",
+      "path": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\super_class\\fusion_data.h5",
+      "expected_sha256": "54A5D85C8AE45DFA6896E390BA0891167E6C3248611C9A448BC5241F700E4856",
+      "current_sha256": "54A5D85C8AE45DFA6896E390BA0891167E6C3248611C9A448BC5241F700E4856",
+      "unchanged": true
+    },
+    {
+      "task": "rhythm",
+      "path": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\rhythm\\fusion_data.h5",
+      "expected_sha256": "2512B21D565CCB379B2A0A382D8FDE861D9197AF06AC8F5A6CD04A9ED285BE86",
+      "current_sha256": "2512B21D565CCB379B2A0A382D8FDE861D9197AF06AC8F5A6CD04A9ED285BE86",
+      "unchanged": true
+    },
+    {
+      "task": "form",
+      "path": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\form\\fusion_data.h5",
+      "expected_sha256": "383EC99AF83E5A7DD397B9D4C678399B86AF7106D58712F9C3F9A948E653A9CB",
+      "current_sha256": "383EC99AF83E5A7DD397B9D4C678399B86AF7106D58712F9C3F9A948E653A9CB",
+      "unchanged": true
+    },
+    {
+      "task": "sub_class_official22",
+      "path": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\sub_class_official22\\fusion_data.h5",
+      "expected_sha256": "9042E6BF878A7D82506AECB15E1805ABBE528DFFB224B1A353BB501673742E4F",
+      "current_sha256": "9042E6BF878A7D82506AECB15E1805ABBE528DFFB224B1A353BB501673742E4F",
+      "unchanged": true
+    }
+  ],
+  "scripts": {
+    "D:\\programing files\\模型融合\\fusion_training\\scripts\\bootstrap_compare.py": "E22D38BF543A1741045EACCF9F866B3F4E07288C0564CEBC5DBF889C87958F31",
+    "D:\\programing files\\模型融合\\fusion_training\\scripts\\case_analysis.py": "C3B5678C37B62938034106A8B595EDCF506935B4A5F9718CE605B2C9344DA7C0",
+    "D:\\programing files\\模型融合\\fusion_training\\scripts\\finalize_experiment.py": "8B0A0F9167CF96CF4050BB90EC220A014D1AEF3A7B7E40957A00F99826616DB3",
+    "D:\\programing files\\模型融合\\fusion_training\\scripts\\fusion_dataset.py": "39306741FF29811BF2C615239B1548121D727BB778E36347157F41969FF4B377",
+    "D:\\programing files\\模型融合\\fusion_training\\scripts\\fusion_models.py": "18F991EB35892EBD2566AC527AEB106314D405A90C88CDD5D7D83FF1E4B98D3C",
+    "D:\\programing files\\模型融合\\fusion_training\\scripts\\summarize_multiseed.py": "23C566021EDA9759AE4FCC9AB610A5EE9C2C4771CE7B27005FE207E9EDB3E82F",
+    "D:\\programing files\\模型融合\\fusion_training\\scripts\\train_fusion.py": "1D051B9C88B26F73165EED53F6D78B2DCB4C52EC9B8936F1B7741CBA281E55F8",
+    "D:\\programing files\\模型融合\\fusion_training\\scripts\\validate_fusion_results.py": "640478E6386E7BD9D6BBB21D6948BF5C0474AC0B8BB86DC45734F304E842E8A0"
+  },
+  "top_level_outputs": {
+    "D:\\programing files\\模型融合\\fusion_training\\validation_report.json": "BDC420319483F1966EE288E1349F3ABD02C88A1CE1FC30B53A1C9867579CDD81",
+    "D:\\programing files\\模型融合\\fusion_training\\all_single_seed_results.csv": "2D5EFC543C8F2713A6199A5000544C4852F1DFDE0D4BC12DF9B090D072521BBB",
+    "D:\\programing files\\模型融合\\fusion_training\\multiseed_summary.csv": "C27E23B63FAB5975A936B4C018705D49CBD4D5CB005D4C395970082F0714DE0C",
+    "D:\\programing files\\模型融合\\fusion_training\\paper_table_mean_std.csv": "23D402A6E599A3D5B85D53B825B8E0DA9C40C18BB458F7F36D6CB6A79C3BF754",
+    "D:\\programing files\\模型融合\\fusion_training\\paper_table_main.csv": "6C73A68E14C8C71C8D66B53DCACD2AFDB87588CA3D78EA23E310654EB1C90856",
+    "D:\\programing files\\模型融合\\fusion_training\\paper_table_ablations.csv": "6BC481F105BF03AF89132F2DFB2C711111A3FF75B36DFE134F0618244F896CC8",
+    "D:\\programing files\\模型融合\\fusion_training\\bootstrap_comparisons.csv": "69AC616C7223A06EF0A294AE4241660D1E3898C0318BA6C033FDA7911CCB1C08",
+    "D:\\programing files\\模型融合\\fusion_training\\case_analysis.csv": "D9B25443199FDAC3E74DBEC44B46FA064A680547FA6C512C6E30503934C083F2",
+    "D:\\programing files\\模型融合\\fusion_training\\gate_analysis.csv": "ED67CAA126BF2E906CD89FFF115F2B82BCBAC9660668653AB33FF2649103F34F",
+    "D:\\programing files\\模型融合\\fusion_training\\class_gain_analysis.csv": "C085E61959C6D0BF84669E6D941C36F22A6708F9FEC07CAF6DF33DA4A14DFBD6",
+    "D:\\programing files\\模型融合\\fusion_training\\run_level_results_and_efficiency.csv": "215E74C1299210617E2F55ADA11D8F7E78FDB3613DD5B584BCE7AAA9EB61C892"
+  },
+  "counts": {
+    "tasks": 4,
+    "actual_supervised_training_runs": 132,
+    "zero_shot_evaluations": 4,
+    "A4_reused_without_retraining": 12,
+    "independently_validated_prediction_sets": 136,
+    "bootstrap_comparisons": 20,
+    "bootstrap_iterations_per_comparison": 2000,
+    "failed_runs": 0
+  },
+  "sub_class_official22": {
+    "original_classes": 23,
+    "current_classes": 22,
+    "excluded_class": "ISCA",
+    "reason": "official Expert-Reviewed observations were not published",
+    "not_full_23_class_reproduction": true
+  }
+}

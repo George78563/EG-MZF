@@ -1,0 +1,27 @@
+{
+  "main_auroc_comparison": {
+    "source": "results/main_tables/paper_table_main.csv",
+    "source_sha256": "6C73A68E14C8C71C8D66B53DCACD2AFDB87588CA3D78EA23E310654EB1C90856",
+    "data_sha256": "0800D1DE5C3C74E0527D061498D9A4C94629D18D39EDD1FEA86B8904B9085F3D"
+  },
+  "ablation_results": {
+    "source": "results/ablations/paper_table_ablations.csv",
+    "source_sha256": "6BC481F105BF03AF89132F2DFB2C711111A3FF75B36DFE134F0618244F896CC8",
+    "data_sha256": "C93D973374FCCDE95E3AD686CA2AC3586EAABA16CCE8F83D4F9D64CF9C4F2CA4"
+  },
+  "bootstrap_forest_plot": {
+    "source": "results/bootstrap/bootstrap_comparisons.csv",
+    "source_sha256": "69AC616C7223A06EF0A294AE4241660D1E3898C0318BA6C033FDA7911CCB1C08",
+    "data_sha256": "65E7618410CD0238C806F419CB51AB47E7E562F75E253CE821BBE8BA18BDC146"
+  },
+  "gate_mean_by_class": {
+    "source": "results/gate_analysis/gate_analysis.csv",
+    "source_sha256": "ED67CAA126BF2E906CD89FFF115F2B82BCBAC9660668653AB33FF2649103F34F",
+    "data_sha256": "C3E6B1BE753F2F53FF8BD8828E3A58368B94AFAC45C440C872AD68C58431368F"
+  },
+  "class_gain_heatmap": {
+    "source": "results/class_analysis/class_gain_analysis.csv",
+    "source_sha256": "C085E61959C6D0BF84669E6D941C36F22A6708F9FEC07CAF6DF33DA4A14DFBD6",
+    "data_sha256": "8EAB057A8044D4C9D5807815089246F5B23166F286A74D07A1DB7E217C133C5B"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "task": "sub_class",
+  "reason": "Official Expert-Reviewed observations.json does not contain ISCA. ISCA is also absent from both author GitHub commits touching the observations file, the author Hugging Face repository contains no observations file, and the published paper points back to the same GitHub source. Generating or substituting ISCA is prohibited.",
+  "missing_class": "ISCA",
+  "official_github": "https://github.com/Tang-Jia-Lu/Zeta",
+  "official_github_head": "a731b60d2a10d44ed758be15564990eb6497f006",
+  "official_huggingface": "https://huggingface.co/jialucode/ZETA",
+  "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12912381/",
+  "created_at": "2026-07-27T16:37:18.609261+08:00"
+}

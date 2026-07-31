@@ -1,0 +1,37 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{EG-MZF ablation results.}
+\label{tab:ablations}
+\begin{tabular}{lllll}
+\toprule
+Task & Model & Macro AUROC & Macro AUPRC & Macro F1 \\
+\midrule
+super\_class & M6\_evidence\_gated & 0.9116 $\pm$ 0.0005 & 0.7875 $\pm$ 0.0010 & 0.7197 $\pm$ 0.0013 \\
+super\_class & A1\_without\_beat & 0.9125 $\pm$ 0.0005 & 0.7888 $\pm$ 0.0011 & 0.7209 $\pm$ 0.0023 \\
+super\_class & A2\_without\_evidence\_statistics & 0.9122 $\pm$ 0.0003 & 0.7878 $\pm$ 0.0005 & 0.7192 $\pm$ 0.0007 \\
+super\_class & A3\_without\_gate & 0.9122 $\pm$ 0.0003 & 0.7878 $\pm$ 0.0005 & 0.7192 $\pm$ 0.0007 \\
+super\_class & A5\_probability\_only\_gate & 0.9116 $\pm$ 0.0005 & 0.7875 $\pm$ 0.0010 & 0.7196 $\pm$ 0.0013 \\
+super\_class & A4\_without\_zeta & 0.9111 $\pm$ 0.0003 & 0.7876 $\pm$ 0.0024 & 0.7185 $\pm$ 0.0043 \\
+rhythm & M6\_evidence\_gated & 0.9758 $\pm$ 0.0023 & 0.6413 $\pm$ 0.0079 & 0.4958 $\pm$ 0.0231 \\
+rhythm & A1\_without\_beat & 0.9767 $\pm$ 0.0008 & 0.6438 $\pm$ 0.0063 & 0.5326 $\pm$ 0.0142 \\
+rhythm & A2\_without\_evidence\_statistics & 0.9764 $\pm$ 0.0014 & 0.6402 $\pm$ 0.0109 & 0.5211 $\pm$ 0.0223 \\
+rhythm & A3\_without\_gate & 0.9764 $\pm$ 0.0014 & 0.6402 $\pm$ 0.0109 & 0.5211 $\pm$ 0.0223 \\
+rhythm & A5\_probability\_only\_gate & 0.9758 $\pm$ 0.0023 & 0.6413 $\pm$ 0.0079 & 0.4958 $\pm$ 0.0231 \\
+rhythm & A4\_without\_zeta & 0.9745 $\pm$ 0.0042 & 0.6464 $\pm$ 0.0040 & 0.5234 $\pm$ 0.0105 \\
+form & M6\_evidence\_gated & 0.8632 $\pm$ 0.0056 & 0.3432 $\pm$ 0.0051 & 0.3426 $\pm$ 0.0205 \\
+form & A1\_without\_beat & 0.8581 $\pm$ 0.0029 & 0.3429 $\pm$ 0.0039 & 0.3473 $\pm$ 0.0141 \\
+form & A2\_without\_evidence\_statistics & 0.8628 $\pm$ 0.0032 & 0.3397 $\pm$ 0.0021 & 0.3341 $\pm$ 0.0085 \\
+form & A3\_without\_gate & 0.8628 $\pm$ 0.0032 & 0.3397 $\pm$ 0.0021 & 0.3341 $\pm$ 0.0085 \\
+form & A5\_probability\_only\_gate & 0.8632 $\pm$ 0.0056 & 0.3432 $\pm$ 0.0051 & 0.3433 $\pm$ 0.0210 \\
+form & A4\_without\_zeta & 0.8615 $\pm$ 0.0025 & 0.3383 $\pm$ 0.0055 & 0.3265 $\pm$ 0.0125 \\
+sub\_class\_official22 & M6\_evidence\_gated & 0.9251 $\pm$ 0.0006 & 0.4792 $\pm$ 0.0110 & 0.4521 $\pm$ 0.0056 \\
+sub\_class\_official22 & A1\_without\_beat & 0.9261 $\pm$ 0.0018 & 0.4875 $\pm$ 0.0163 & 0.4574 $\pm$ 0.0157 \\
+sub\_class\_official22 & A2\_without\_evidence\_statistics & 0.9265 $\pm$ 0.0022 & 0.4832 $\pm$ 0.0107 & 0.4614 $\pm$ 0.0123 \\
+sub\_class\_official22 & A3\_without\_gate & 0.9265 $\pm$ 0.0022 & 0.4832 $\pm$ 0.0107 & 0.4614 $\pm$ 0.0123 \\
+sub\_class\_official22 & A5\_probability\_only\_gate & 0.9251 $\pm$ 0.0006 & 0.4793 $\pm$ 0.0111 & 0.4523 $\pm$ 0.0055 \\
+sub\_class\_official22 & A4\_without\_zeta & 0.9236 $\pm$ 0.0031 & 0.4721 $\pm$ 0.0022 & 0.4528 $\pm$ 0.0098 \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{0.98\linewidth}\footnotesize No numerical best is bolded. A2 and A3 implement the same fixed-gate formula under the provided definitions. A4 reuses M2 without retraining.\end{minipage}
+\end{table*}

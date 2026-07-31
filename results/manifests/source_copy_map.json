@@ -1,0 +1,805 @@
+{
+  "generated_at": "2026-07-28T00:49:06.054407+08:00",
+  "records": [
+    {
+      "release_path": "src/melp_extraction/extract_ptbxl_embeddings.py",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/scripts/inference/extract_ptbxl_embeddings.py",
+      "source_sha256": "7530E388BA44556E30480D16D97855BBE77042D268BFAB5D0565C8D2F0B17624",
+      "release_sha256": "95A839362B0266786655AB2FEA6FD8C7A40F165245E6D72FBD439A96CB058405",
+      "byte_identical": false,
+      "file_size": 6978,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/melp_extraction/extract_ptbxl_batch_embeddings.py",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/scripts/inference/extract_ptbxl_batch_embeddings.py",
+      "source_sha256": "C6619A04C3D8660CC7EAC40622A83AB8E77922B77F5E8860C7EA9B217FADF0B9",
+      "release_sha256": "0D01B8998B12B3C51CA5D313449FE7F82ADCEBAC0017682DF2280C4B77467065",
+      "byte_identical": false,
+      "file_size": 31676,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/melp_extraction/evaluate_melp_linear_probe.py",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/scripts/evaluation/evaluate_melp_linear_probe.py",
+      "source_sha256": "BF5DEC7DB526A7DB076AD3519FCFF4B6FF709FC12EB489830B5FB4EE0E35653E",
+      "release_sha256": "FF10C96B6A39B2287F079C237449CE3E3190894507F39A384659434FC013061A",
+      "byte_identical": false,
+      "file_size": 35761,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/melp_extraction/summarize_melp_multiseed.py",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/scripts/evaluation/summarize_melp_multiseed.py",
+      "source_sha256": "1A5AA45FB5E33C89705E6A55CB3F83AFE3A3F0B8DC9483A35A3BFAFC1435A8A0",
+      "release_sha256": "92CC2F924A0362804EC1A5FF5E776589A5DDB5D6A3AF205E6F012A9D5FDCEBA7",
+      "byte_identical": false,
+      "file_size": 4017,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/zeta_reproduction/zeta_runtime.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/reproduction/zeta_runtime.py",
+      "source_sha256": "6DF101570F41C1278D3F808382E7FBF5196658F3072525D88DCF80994A3D356D",
+      "release_sha256": "5885CA857943072AC0DF25E4782BB775F0F5163014E5E4892B3203A15750BEDB",
+      "byte_identical": false,
+      "file_size": 13302,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/zeta_reproduction/preflight_zeta_ptbxl.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/reproduction/preflight_zeta_ptbxl.py",
+      "source_sha256": "DF96C033130FD33F5ED0E902280D7086F30DB6E39A705D2786349C4855ADB810",
+      "release_sha256": "C0FE0E0C25C3A3CB5C40D3AB5635E303F1577B4A88B2EAD92C3FE71177B2B85A",
+      "byte_identical": false,
+      "file_size": 16040,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/zeta_reproduction/reproduce_zeta_ptbxl.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/reproduction/reproduce_zeta_ptbxl.py",
+      "source_sha256": "D1B57C445697E50D46F8B690355B2A282CB3E72422AD424AAE30AB7369C6398D",
+      "release_sha256": "657D3A9DF6AFB81C04156B7F26649EAC296990E6C948FE543CE2CF6295BE76FD",
+      "byte_identical": false,
+      "file_size": 23574,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/zeta_reproduction/validate_zeta_reproduction.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/reproduction/validate_zeta_reproduction.py",
+      "source_sha256": "C4B22B0E383D78619C9981096AC5E12CBE6D8CCB57888C789CE002D635FEA445",
+      "release_sha256": "036EC807948FB3FB5F451DC1DBBD8A82A209486CC6152B628BFEF5661A509BF0",
+      "byte_identical": false,
+      "file_size": 8040,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/zeta_reproduction/align_zeta_with_melp.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/reproduction/align_zeta_with_melp.py",
+      "source_sha256": "6EC98B56819EF5DCB5A34828A09C8CEA53AD7FB5CD722F420945CA381608B7CF",
+      "release_sha256": "F05312389B7F765AE36CB9CA89422DF62A717A90FEB2D62A99742263CAF65267",
+      "byte_identical": false,
+      "file_size": 5578,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_preparation/fusion_common.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/fusion_preparation/fusion_common.py",
+      "source_sha256": "08D8F4C01AE2AA5276450D46F53F4DA09E3F14698595BFADF4ABA881B0858002",
+      "release_sha256": "1FD0DD73684B1DB8866D7EF253A42DB62E7295456D518421BD21EC8530D21C24",
+      "byte_identical": false,
+      "file_size": 2979,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_preparation/generate_zeta_all_splits.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/fusion_preparation/generate_zeta_all_splits.py",
+      "source_sha256": "78A2024195760A1CC73836C68306011E9AA19E80BEEEC50E18A4FFA8F1A9F4AA",
+      "release_sha256": "240706028FE69E26913AC0A68E2455BA1F081A0BAAF79ED859A5F601D39BADE7",
+      "byte_identical": false,
+      "file_size": 27366,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_preparation/validate_zeta_all_splits.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/fusion_preparation/validate_zeta_all_splits.py",
+      "source_sha256": "5BA02446FA4E5EB1A19D062B0CAF16CC8003A74F95DC617F43CF88ED786FFB44",
+      "release_sha256": "3F3C4A10E672073962780318D4BA09CECC0E6D3BCBEEC07527C5FBB500BBC9A7",
+      "byte_identical": false,
+      "file_size": 9197,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_preparation/create_fusion_dataset.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/fusion_preparation/create_fusion_dataset.py",
+      "source_sha256": "C8B753B12F47B2B3E652BE829405F2A2E5467B812E54545C1AFD45A2824D3614",
+      "release_sha256": "8701FE24A8FF4619BD046715341D2079D49DA4A3AA382865A47894D013D70A2A",
+      "byte_identical": false,
+      "file_size": 14496,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_preparation/validate_fusion_dataset.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/fusion_preparation/validate_fusion_dataset.py",
+      "source_sha256": "CC96334CB4954374BB89FCF11F117891352EB90128D443F4B055969A621FED30",
+      "release_sha256": "8A4CEFC170E2AC5B635997BACA693CE1ECF9FE684C7D5F24595A41B4E390D9ED",
+      "byte_identical": false,
+      "file_size": 12581,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_preparation/summarize_fusion_preparation.py",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/scripts/fusion_preparation/summarize_fusion_preparation.py",
+      "source_sha256": "2179173CA8625B530A3ACEFAAA81E854228F3F32AEC3DCF5264613D66458F359",
+      "release_sha256": "9B1B03FD9E58822B2A9162131172BB83C5596BAFF9992D618A727CC49DFA952B",
+      "byte_identical": false,
+      "file_size": 19817,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_training/bootstrap_compare.py",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/scripts/bootstrap_compare.py",
+      "source_sha256": "E22D38BF543A1741045EACCF9F866B3F4E07288C0564CEBC5DBF889C87958F31",
+      "release_sha256": "17ED6A6DB824749C05B11E27638A6502BCD1147766DD8A88112B90CF74709EFB",
+      "byte_identical": false,
+      "file_size": 6160,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_training/case_analysis.py",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/scripts/case_analysis.py",
+      "source_sha256": "C3B5678C37B62938034106A8B595EDCF506935B4A5F9718CE605B2C9344DA7C0",
+      "release_sha256": "E53BCA12559006029FC8DF85DE2A79C307B9900B29B3D00370DB5202EBE0B946",
+      "byte_identical": false,
+      "file_size": 6959,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_training/finalize_experiment.py",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/scripts/finalize_experiment.py",
+      "source_sha256": "8B0A0F9167CF96CF4050BB90EC220A014D1AEF3A7B7E40957A00F99826616DB3",
+      "release_sha256": "D5EE0DB43155C3A57DBD3F5124A75FC2FBF7BC4CC008C49E08719741C3993E0B",
+      "byte_identical": false,
+      "file_size": 19726,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_training/fusion_dataset.py",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/scripts/fusion_dataset.py",
+      "source_sha256": "39306741FF29811BF2C615239B1548121D727BB778E36347157F41969FF4B377",
+      "release_sha256": "5C9FE18634D5058CC379A242AE65E5A54E97F0DE8D790665CEE134549459EF02",
+      "byte_identical": false,
+      "file_size": 12006,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_training/fusion_models.py",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/scripts/fusion_models.py",
+      "source_sha256": "18F991EB35892EBD2566AC527AEB106314D405A90C88CDD5D7D83FF1E4B98D3C",
+      "release_sha256": "31F397F75B425516E3C0682E0A1CBBCABDF381DA5996F5E51F74966819D278C7",
+      "byte_identical": false,
+      "file_size": 5818,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_training/summarize_multiseed.py",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/scripts/summarize_multiseed.py",
+      "source_sha256": "23C566021EDA9759AE4FCC9AB610A5EE9C2C4771CE7B27005FE207E9EDB3E82F",
+      "release_sha256": "DD49375E0C15D11956AE91ED66DDB664CA31486D0E704E43D458B0B204EB4EE1",
+      "byte_identical": false,
+      "file_size": 7127,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_training/train_fusion.py",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/scripts/train_fusion.py",
+      "source_sha256": "1D051B9C88B26F73165EED53F6D78B2DCB4C52EC9B8936F1B7741CBA281E55F8",
+      "release_sha256": "32621BAA4EAC700B27E30981C3ADD57A676113C242F6555451DC0EDD580D0D89",
+      "byte_identical": false,
+      "file_size": 29305,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "src/fusion_training/validate_fusion_results.py",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/scripts/validate_fusion_results.py",
+      "source_sha256": "640478E6386E7BD9D6BBB21D6948BF5C0474AC0B8BB86DC45734F304E842E8A0",
+      "release_sha256": "F9F1B9CC2CE87EBF8356F1D47ADC5D53A6D1A8BE2D6DDCBE2D3C7E726061DA88",
+      "byte_identical": false,
+      "file_size": 7634,
+      "file_category": "project code",
+      "generated_or_copied": "path-adapted copy"
+    },
+    {
+      "release_path": "results/final_report.md",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/final_report.md",
+      "source_sha256": "79A98A8FC6454AAFDDE5A92E40941D0D8B6A95B47427FE013363D3CAACCA32C3",
+      "release_sha256": "79A98A8FC6454AAFDDE5A92E40941D0D8B6A95B47427FE013363D3CAACCA32C3",
+      "byte_identical": true,
+      "file_size": 13021,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/manifests/FUSION_EXPERIMENT_COMPLETE.json",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/FUSION_EXPERIMENT_COMPLETE.json",
+      "source_sha256": "0B44E785207EC9A81B2D0A7C585D1D390543D1F195FFB323F117DE996BA82BD5",
+      "release_sha256": "0B44E785207EC9A81B2D0A7C585D1D390543D1F195FFB323F117DE996BA82BD5",
+      "byte_identical": true,
+      "file_size": 1316,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/main_tables/paper_table_main.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/paper_table_main.csv",
+      "source_sha256": "6C73A68E14C8C71C8D66B53DCACD2AFDB87588CA3D78EA23E310654EB1C90856",
+      "release_sha256": "6C73A68E14C8C71C8D66B53DCACD2AFDB87588CA3D78EA23E310654EB1C90856",
+      "byte_identical": true,
+      "file_size": 8220,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/ablations/paper_table_ablations.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/paper_table_ablations.csv",
+      "source_sha256": "6BC481F105BF03AF89132F2DFB2C711111A3FF75B36DFE134F0618244F896CC8",
+      "release_sha256": "6BC481F105BF03AF89132F2DFB2C711111A3FF75B36DFE134F0618244F896CC8",
+      "byte_identical": true,
+      "file_size": 6259,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/main_tables/fusion_paper_table_mean_std.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/paper_table_mean_std.csv",
+      "source_sha256": "23D402A6E599A3D5B85D53B825B8E0DA9C40C18BB458F7F36D6CB6A79C3BF754",
+      "release_sha256": "23D402A6E599A3D5B85D53B825B8E0DA9C40C18BB458F7F36D6CB6A79C3BF754",
+      "byte_identical": true,
+      "file_size": 12767,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/all_single_seed_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/all_single_seed_results.csv",
+      "source_sha256": "2D5EFC543C8F2713A6199A5000544C4852F1DFDE0D4BC12DF9B090D072521BBB",
+      "release_sha256": "2D5EFC543C8F2713A6199A5000544C4852F1DFDE0D4BC12DF9B090D072521BBB",
+      "byte_identical": true,
+      "file_size": 16087,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/run_level_results_and_efficiency.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/run_level_results_and_efficiency.csv",
+      "source_sha256": "215E74C1299210617E2F55ADA11D8F7E78FDB3613DD5B584BCE7AAA9EB61C892",
+      "release_sha256": "215E74C1299210617E2F55ADA11D8F7E78FDB3613DD5B584BCE7AAA9EB61C892",
+      "byte_identical": true,
+      "file_size": 28780,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/bootstrap/bootstrap_comparisons.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/bootstrap_comparisons.csv",
+      "source_sha256": "69AC616C7223A06EF0A294AE4241660D1E3898C0318BA6C033FDA7911CCB1C08",
+      "release_sha256": "69AC616C7223A06EF0A294AE4241660D1E3898C0318BA6C033FDA7911CCB1C08",
+      "byte_identical": true,
+      "file_size": 4850,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/bootstrap/bootstrap_config.json",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/bootstrap_config.json",
+      "source_sha256": "0C49809B63066FDC0B68AA833AC97F2C01AE1E090CEFFFFE2514D58BBBDE9F76",
+      "release_sha256": "0C49809B63066FDC0B68AA833AC97F2C01AE1E090CEFFFFE2514D58BBBDE9F76",
+      "byte_identical": true,
+      "file_size": 847,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/validation/fusion_validation_report.json",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/validation_report.json",
+      "source_sha256": "BDC420319483F1966EE288E1349F3ABD02C88A1CE1FC30B53A1C9867579CDD81",
+      "release_sha256": "BDC420319483F1966EE288E1349F3ABD02C88A1CE1FC30B53A1C9867579CDD81",
+      "byte_identical": true,
+      "file_size": 89616,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/class_analysis/class_gain_analysis.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/class_gain_analysis.csv",
+      "source_sha256": "C085E61959C6D0BF84669E6D941C36F22A6708F9FEC07CAF6DF33DA4A14DFBD6",
+      "release_sha256": "C085E61959C6D0BF84669E6D941C36F22A6708F9FEC07CAF6DF33DA4A14DFBD6",
+      "byte_identical": true,
+      "file_size": 7384,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/gate_analysis/gate_analysis.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/gate_analysis.csv",
+      "source_sha256": "ED67CAA126BF2E906CD89FFF115F2B82BCBAC9660668653AB33FF2649103F34F",
+      "release_sha256": "ED67CAA126BF2E906CD89FFF115F2B82BCBAC9660668653AB33FF2649103F34F",
+      "byte_identical": true,
+      "file_size": 21025,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/case_analysis/case_analysis.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/case_analysis.csv",
+      "source_sha256": "D9B25443199FDAC3E74DBEC44B46FA064A680547FA6C512C6E30503934C083F2",
+      "release_sha256": "D9B25443199FDAC3E74DBEC44B46FA064A680547FA6C512C6E30503934C083F2",
+      "byte_identical": true,
+      "file_size": 165578,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/manifests/fusion_experiment_manifest.json",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/experiment_manifest.json",
+      "source_sha256": "857E610E8571E6099F3DFD6CE40E9551926D90F64B098B0B29C0C3AB205908B6",
+      "release_sha256": "857E610E8571E6099F3DFD6CE40E9551926D90F64B098B0B29C0C3AB205908B6",
+      "byte_identical": true,
+      "file_size": 5766,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/main_tables/fusion_multiseed_summary.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/multiseed_summary.csv",
+      "source_sha256": "C27E23B63FAB5975A936B4C018705D49CBD4D5CB005D4C395970082F0714DE0C",
+      "release_sha256": "C27E23B63FAB5975A936B4C018705D49CBD4D5CB005D4C395970082F0714DE0C",
+      "byte_identical": true,
+      "file_size": 27080,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/model_efficiency.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/model_efficiency.csv",
+      "source_sha256": "0FDFA6EC4CCE5D28DF6DB3ECF87058C45C7BFE76C1E4219375A47E57A50F3627",
+      "release_sha256": "0FDFA6EC4CCE5D28DF6DB3ECF87058C45C7BFE76C1E4219375A47E57A50F3627",
+      "byte_identical": true,
+      "file_size": 16406,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/per_class_all_seeds.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/per_class_all_seeds.csv",
+      "source_sha256": "A5816A948F60B2F8E893FDD326754F79456AA71C1A60D865B0E7DDCBB8454D6E",
+      "release_sha256": "A5816A948F60B2F8E893FDD326754F79456AA71C1A60D865B0E7DDCBB8454D6E",
+      "byte_identical": true,
+      "file_size": 293790,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/main_tables/zeta_raw_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/zeta_raw_results.csv",
+      "source_sha256": "DCF0300CB1A79408B8CEFA8C037A8EF6977EE40A7BC9154A8265467B65219B20",
+      "release_sha256": "DCF0300CB1A79408B8CEFA8C037A8EF6977EE40A7BC9154A8265467B65219B20",
+      "byte_identical": true,
+      "file_size": 483,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/class_analysis/m6_improvements.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/m6_improvements.csv",
+      "source_sha256": "EAA738AB78F6AC5F1B3B28CD28590427851E0CE7E8E5E69A41E8F5F8386EB380",
+      "release_sha256": "EAA738AB78F6AC5F1B3B28CD28590427851E0CE7E8E5E69A41E8F5F8386EB380",
+      "byte_identical": true,
+      "file_size": 275,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/validation/failed_runs.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/failed_runs.csv",
+      "source_sha256": "A8DEA98C6A10101494AEE693948AC501822F2416069F4F457EEEFF1886BD1169",
+      "release_sha256": "A8DEA98C6A10101494AEE693948AC501822F2416069F4F457EEEFF1886BD1169",
+      "byte_identical": true,
+      "file_size": 44,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/validation/pipeline_smoke_report.json",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/pipeline_smoke_report.json",
+      "source_sha256": "F00F997F008531D4725B71C012CB1CD428E230DCAA8D88118B6927918580001F",
+      "release_sha256": "F00F997F008531D4725B71C012CB1CD428E230DCAA8D88118B6927918580001F",
+      "byte_identical": true,
+      "file_size": 784,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/manifests/preparation_READY_FOR_FUSION.json",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_preparation/READY_FOR_FUSION.json",
+      "source_sha256": "E435F294EA907DE638D0AF1BEC0A06F4CB429B5690B32265DCDF70A36F4CEEFC",
+      "release_sha256": "E435F294EA907DE638D0AF1BEC0A06F4CB429B5690B32265DCDF70A36F4CEEFC",
+      "byte_identical": true,
+      "file_size": 2080,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/manifests/preparation_fusion_manifest.json",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_preparation/fusion_manifest.json",
+      "source_sha256": "7C4816BA892B075C4AA214CDDEDFEB8481CA2B30A31B4404307A098DFD4CC66D",
+      "release_sha256": "7C4816BA892B075C4AA214CDDEDFEB8481CA2B30A31B4404307A098DFD4CC66D",
+      "byte_identical": true,
+      "file_size": 19841,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/validation/preparation_validation_report.json",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_preparation/validation_report.json",
+      "source_sha256": "56E4A6681B32315CB9D8BC72EE3F3F66444C8D3811633782103ECEC7167728CB",
+      "release_sha256": "56E4A6681B32315CB9D8BC72EE3F3F66444C8D3811633782103ECEC7167728CB",
+      "byte_identical": true,
+      "file_size": 18664,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/validation/zeta_all_splits_validation_report.json",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_preparation/zeta_all_splits_validation_report.json",
+      "source_sha256": "3E923EF0FFB3B59A13E2F71D371F9F515A4792B106B230DDAFD4C944981C9B6A",
+      "release_sha256": "3E923EF0FFB3B59A13E2F71D371F9F515A4792B106B230DDAFD4C944981C9B6A",
+      "byte_identical": true,
+      "file_size": 7949,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/class_analysis/pre_fusion_complementarity.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_preparation/pre_fusion_complementarity.csv",
+      "source_sha256": "6FBDBF4BD3AA2F240E900AF87927C0D3BDF5DEBACBD1FF29D138BF3D1D3BB640",
+      "release_sha256": "6FBDBF4BD3AA2F240E900AF87927C0D3BDF5DEBACBD1FF29D138BF3D1D3BB640",
+      "byte_identical": true,
+      "file_size": 41763,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/manifests/preparation_final_report.md",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_preparation/final_report.md",
+      "source_sha256": "B06D76F8A6CBC97024D1A5439C4534B735CDF3AD2C62721E2BB818B5F6A086F9",
+      "release_sha256": "B06D76F8A6CBC97024D1A5439C4534B735CDF3AD2C62721E2BB818B5F6A086F9",
+      "byte_identical": true,
+      "file_size": 5807,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/zeta/super_class/summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/outputs/zeta_reproduction/super_class/summary_results.csv",
+      "source_sha256": "D8E0D5690FA7033E42364AEA905CAEF45CF37E3B7C0EDA3E62FAC7E40ADEAA75",
+      "release_sha256": "D8E0D5690FA7033E42364AEA905CAEF45CF37E3B7C0EDA3E62FAC7E40ADEAA75",
+      "byte_identical": true,
+      "file_size": 148,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/zeta/super_class/per_class_auc.csv",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/outputs/zeta_reproduction/super_class/per_class_auc.csv",
+      "source_sha256": "DE38F08830F8B17B336CEA11F27DA8436CA20F65ADBF757D760FD15E8672523C",
+      "release_sha256": "DE38F08830F8B17B336CEA11F27DA8436CA20F65ADBF757D760FD15E8672523C",
+      "byte_identical": true,
+      "file_size": 280,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/zeta/rhythm/summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/outputs/zeta_reproduction/rhythm/summary_results.csv",
+      "source_sha256": "8D2FE51EB2E856F6197D960F152B3F30F1DF7D6081AC08264A96F5EB07097670",
+      "release_sha256": "8D2FE51EB2E856F6197D960F152B3F30F1DF7D6081AC08264A96F5EB07097670",
+      "byte_identical": true,
+      "file_size": 143,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/zeta/rhythm/per_class_auc.csv",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/outputs/zeta_reproduction/rhythm/per_class_auc.csv",
+      "source_sha256": "CEF8FF97B1CFFF3F6027AFAD26F59355C0D59B318C8130EB9075F8A047E9FBBD",
+      "release_sha256": "CEF8FF97B1CFFF3F6027AFAD26F59355C0D59B318C8130EB9075F8A047E9FBBD",
+      "byte_identical": true,
+      "file_size": 534,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/zeta/form/summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/outputs/zeta_reproduction/form/summary_results.csv",
+      "source_sha256": "0BF0B1EF0252DAF15300813A15F8667DC2198C9719A0F87BCF813DE2627ABA93",
+      "release_sha256": "0BF0B1EF0252DAF15300813A15F8667DC2198C9719A0F87BCF813DE2627ABA93",
+      "byte_identical": true,
+      "file_size": 142,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/zeta/form/per_class_auc.csv",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/outputs/zeta_reproduction/form/per_class_auc.csv",
+      "source_sha256": "8401825B4078406746F5050C922C47D5EC64F2799178C34A6152C1BB340F9F69",
+      "release_sha256": "8401825B4078406746F5050C922C47D5EC64F2799178C34A6152C1BB340F9F69",
+      "byte_identical": true,
+      "file_size": 753,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/validation/zeta_validation_report.json",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/outputs/zeta_reproduction/validation_report.json",
+      "source_sha256": "F0229C99222FABC63C79A4760A52EF87CBA3DC480C4D23541FB901195BAE5A56",
+      "release_sha256": "F0229C99222FABC63C79A4760A52EF87CBA3DC480C4D23541FB901195BAE5A56",
+      "byte_identical": true,
+      "file_size": 9272,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/validation/zeta_alignment_with_melp.json",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/outputs/zeta_reproduction/alignment_with_melp.json",
+      "source_sha256": "69083C285C4206B014C9B2DFA268F9AFA8BE274044FFE5AAFB83825161E51AC7",
+      "release_sha256": "69083C285C4206B014C9B2DFA268F9AFA8BE274044FFE5AAFB83825161E51AC7",
+      "byte_identical": true,
+      "file_size": 3959,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/zeta/sub_class/blocked_report.json",
+      "source_path": "<LOCAL_WORKSPACE>/Zeta-main/outputs/zeta_reproduction/sub_class/blocked_report.json",
+      "source_sha256": "C7E4C21CAB045481F8051E99E0B2E9DC7FA91047C0765A836CA02C22F3222C6D",
+      "release_sha256": "C7E4C21CAB045481F8051E99E0B2E9DC7FA91047C0765A836CA02C22F3222C6D",
+      "byte_identical": true,
+      "file_size": 740,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/main_tables/melp_multiseed_summary.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/multiseed_summary.csv",
+      "source_sha256": "AD1EF8A397E3089ABEF98CF8ACEC7DD8C1D20ABA09427D2ACDDE123F006C6026",
+      "release_sha256": "AD1EF8A397E3089ABEF98CF8ACEC7DD8C1D20ABA09427D2ACDDE123F006C6026",
+      "byte_identical": true,
+      "file_size": 1943,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/main_tables/melp_paper_table_mean_std.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/paper_table_mean_std.csv",
+      "source_sha256": "7146624F50F5C94CAEE99E0FFEFEDC1CE45842F0E310A8A37DE9CB65E6208A2F",
+      "release_sha256": "7146624F50F5C94CAEE99E0FFEFEDC1CE45842F0E310A8A37DE9CB65E6208A2F",
+      "byte_identical": true,
+      "file_size": 826,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/main_tables/melp_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/summary_results.csv",
+      "source_sha256": "043E099126B4EAE579A12586200178434006506EB6535E20879774B1C6BA8FBF",
+      "release_sha256": "043E099126B4EAE579A12586200178434006506EB6535E20879774B1C6BA8FBF",
+      "byte_identical": true,
+      "file_size": 395,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/super_class/seed_42_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/super_class/seed_42/summary_results.csv",
+      "source_sha256": "9238745AE953609B13686E90BE3D13C413139586C3AB69BDDFC4046F9A9EF119",
+      "release_sha256": "9238745AE953609B13686E90BE3D13C413139586C3AB69BDDFC4046F9A9EF119",
+      "byte_identical": true,
+      "file_size": 143,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/super_class/seed_123_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/super_class/seed_123/summary_results.csv",
+      "source_sha256": "B565A0405240EF1D985C85BDA73EE142824AC9E6A07ED67FCFC242A13CBBFD2F",
+      "release_sha256": "B565A0405240EF1D985C85BDA73EE142824AC9E6A07ED67FCFC242A13CBBFD2F",
+      "byte_identical": true,
+      "file_size": 143,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/super_class/seed_2026_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/super_class/seed_2026/summary_results.csv",
+      "source_sha256": "23D0706590BC3FDD24A0BE62250976E3C5232A74F70271401108D84B77B98399",
+      "release_sha256": "23D0706590BC3FDD24A0BE62250976E3C5232A74F70271401108D84B77B98399",
+      "byte_identical": true,
+      "file_size": 142,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/rhythm/seed_42_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/rhythm/seed_42/summary_results.csv",
+      "source_sha256": "D1A0F9860D838F9CCE7E23F1D871D2CD9379E6538BE2F47186A9DBC29825117D",
+      "release_sha256": "D1A0F9860D838F9CCE7E23F1D871D2CD9379E6538BE2F47186A9DBC29825117D",
+      "byte_identical": true,
+      "file_size": 138,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/rhythm/seed_123_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/rhythm/seed_123/summary_results.csv",
+      "source_sha256": "396E30DF27F0E41F7363098E56028CCC6C02164866853E534E05B303B1EF32A9",
+      "release_sha256": "396E30DF27F0E41F7363098E56028CCC6C02164866853E534E05B303B1EF32A9",
+      "byte_identical": true,
+      "file_size": 137,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/rhythm/seed_2026_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/rhythm/seed_2026/summary_results.csv",
+      "source_sha256": "615FA797207D0DD5920A03D9AACEB76944BB4924D84D74C85F39C66A0B4C9C29",
+      "release_sha256": "615FA797207D0DD5920A03D9AACEB76944BB4924D84D74C85F39C66A0B4C9C29",
+      "byte_identical": true,
+      "file_size": 137,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/sub_class/seed_42_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/sub_class/seed_42/summary_results.csv",
+      "source_sha256": "BF39C378E6245285CB8241079484E19B4CC9162484E5AFFA2072A2EA05F21E94",
+      "release_sha256": "BF39C378E6245285CB8241079484E19B4CC9162484E5AFFA2072A2EA05F21E94",
+      "byte_identical": true,
+      "file_size": 141,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/sub_class/seed_123_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/sub_class/seed_123/summary_results.csv",
+      "source_sha256": "D4BA2FFF236EF2A59D81F830A3457537A267AF63E2CDF3ACA69D8D06FF49B2CA",
+      "release_sha256": "D4BA2FFF236EF2A59D81F830A3457537A267AF63E2CDF3ACA69D8D06FF49B2CA",
+      "byte_identical": true,
+      "file_size": 143,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/sub_class/seed_2026_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/sub_class/seed_2026/summary_results.csv",
+      "source_sha256": "78B4C19A948E8431D7052927819ED708896AAB4C359C3EDC5F603116F8A9BABC",
+      "release_sha256": "78B4C19A948E8431D7052927819ED708896AAB4C359C3EDC5F603116F8A9BABC",
+      "byte_identical": true,
+      "file_size": 143,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/form/seed_42_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/form/seed_42/summary_results.csv",
+      "source_sha256": "A10085B7DB2A29FC3B9AFA660B7B4C9C5509E882EC40263B160E829531A3EF96",
+      "release_sha256": "A10085B7DB2A29FC3B9AFA660B7B4C9C5509E882EC40263B160E829531A3EF96",
+      "byte_identical": true,
+      "file_size": 134,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/form/seed_123_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/form/seed_123/summary_results.csv",
+      "source_sha256": "F08AE79A9EF2D13BB89C5011BF3E4A636DB24E6E0DA97B647BEFB2D49B641762",
+      "release_sha256": "F08AE79A9EF2D13BB89C5011BF3E4A636DB24E6E0DA97B647BEFB2D49B641762",
+      "byte_identical": true,
+      "file_size": 135,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "results/per_task/melp/form/seed_2026_summary_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/form/seed_2026/summary_results.csv",
+      "source_sha256": "D0FC34975BC0971249B489FB51D491635FD7F096701C56804679CF24FCA05FE2",
+      "release_sha256": "D0FC34975BC0971249B489FB51D491635FD7F096701C56804679CF24FCA05FE2",
+      "byte_identical": true,
+      "file_size": 137,
+      "file_category": "verified result",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "paper_assets/csv_tables/table_main_results.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/paper_table_main.csv",
+      "source_sha256": "6C73A68E14C8C71C8D66B53DCACD2AFDB87588CA3D78EA23E310654EB1C90856",
+      "release_sha256": "6C73A68E14C8C71C8D66B53DCACD2AFDB87588CA3D78EA23E310654EB1C90856",
+      "byte_identical": true,
+      "file_size": 8220,
+      "file_category": "paper table source",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "paper_assets/csv_tables/table_ablations.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/paper_table_ablations.csv",
+      "source_sha256": "6BC481F105BF03AF89132F2DFB2C711111A3FF75B36DFE134F0618244F896CC8",
+      "release_sha256": "6BC481F105BF03AF89132F2DFB2C711111A3FF75B36DFE134F0618244F896CC8",
+      "byte_identical": true,
+      "file_size": 6259,
+      "file_category": "paper table source",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "paper_assets/csv_tables/table_bootstrap.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/bootstrap_comparisons.csv",
+      "source_sha256": "69AC616C7223A06EF0A294AE4241660D1E3898C0318BA6C033FDA7911CCB1C08",
+      "release_sha256": "69AC616C7223A06EF0A294AE4241660D1E3898C0318BA6C033FDA7911CCB1C08",
+      "byte_identical": true,
+      "file_size": 4850,
+      "file_category": "paper table source",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "paper_assets/csv_tables/table_efficiency.csv",
+      "source_path": "<LOCAL_WORKSPACE>/fusion_training/run_level_results_and_efficiency.csv",
+      "source_sha256": "215E74C1299210617E2F55ADA11D8F7E78FDB3613DD5B584BCE7AAA9EB61C892",
+      "release_sha256": "215E74C1299210617E2F55ADA11D8F7E78FDB3613DD5B584BCE7AAA9EB61C892",
+      "byte_identical": true,
+      "file_size": 28780,
+      "file_category": "paper table source",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "paper_assets/csv_tables/table_melp_baseline.csv",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/outputs/melp_linear_probe/paper_table_mean_std.csv",
+      "source_sha256": "7146624F50F5C94CAEE99E0FFEFEDC1CE45842F0E310A8A37DE9CB65E6208A2F",
+      "release_sha256": "7146624F50F5C94CAEE99E0FFEFEDC1CE45842F0E310A8A37DE9CB65E6208A2F",
+      "byte_identical": true,
+      "file_size": 826,
+      "file_category": "paper table source",
+      "generated_or_copied": "copied"
+    },
+    {
+      "release_path": "third_party_licenses/MELP_LICENSE.txt",
+      "source_path": "<LOCAL_WORKSPACE>/MELP-main/LICENSE",
+      "source_sha256": "6F98793C0A55056645B0DB4B5DB66B7542D570D537F75A3A311E0617D9DB630A",
+      "release_sha256": "6F98793C0A55056645B0DB4B5DB66B7542D570D537F75A3A311E0617D9DB630A",
+      "byte_identical": true,
+      "file_size": 1068,
+      "file_category": "third-party license",
+      "generated_or_copied": "copied"
+    }
+  ]
+}

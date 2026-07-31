@@ -1,0 +1,339 @@
+{
+  "tasks": {
+    "super_class": {
+      "status": "passed",
+      "task": "super_class",
+      "n_samples": 2158,
+      "n_classes": 5,
+      "class_names": [
+        "HYP",
+        "NORM",
+        "MI",
+        "CD",
+        "STTC"
+      ],
+      "per_class": [
+        {
+          "class_name": "HYP",
+          "positive_support": 262,
+          "negative_support": 1896,
+          "auc": 0.7239467581408832
+        },
+        {
+          "class_name": "NORM",
+          "positive_support": 963,
+          "negative_support": 1195,
+          "auc": 0.7512119987660596
+        },
+        {
+          "class_name": "MI",
+          "positive_support": 550,
+          "negative_support": 1608,
+          "auc": 0.7157779285391226
+        },
+        {
+          "class_name": "CD",
+          "positive_support": 496,
+          "negative_support": 1662,
+          "auc": 0.7786079247700013
+        },
+        {
+          "class_name": "STTC",
+          "positive_support": 521,
+          "negative_support": 1637,
+          "auc": 0.7783185617621298
+        }
+      ],
+      "macro_auc": 0.7495726343956394,
+      "maximum_per_class_auc_difference": 0.0,
+      "macro_auc_difference": 0.0,
+      "tolerance": 1e-12,
+      "checks": {
+        "sample_count_matches_csv": true,
+        "ecg_id_has_no_duplicates": true,
+        "ecg_id_matches_csv_in_order": true,
+        "labels_match_csv_elementwise": true,
+        "class_names_match_csv_in_order": true,
+        "all_samples_completed": true,
+        "scores_are_finite": true,
+        "scores_in_zero_one": true,
+        "evidence_recomputes_to_saved_scores": true,
+        "per_class_auc_matches_saved_under_1e-12": true,
+        "macro_auc_matches_saved_under_1e-12": true
+      }
+    },
+    "rhythm": {
+      "status": "passed",
+      "task": "rhythm",
+      "n_samples": 2098,
+      "n_classes": 12,
+      "class_names": [
+        "SVARR",
+        "BIGU",
+        "STACH",
+        "SARRH",
+        "SBRAD",
+        "TRIGU",
+        "AFIB",
+        "SR",
+        "SVTAC",
+        "PSVT",
+        "AFLT",
+        "PACE"
+      ],
+      "per_class": [
+        {
+          "class_name": "SVARR",
+          "positive_support": 14,
+          "negative_support": 2084,
+          "auc": 0.7815670414038935
+        },
+        {
+          "class_name": "BIGU",
+          "positive_support": 8,
+          "negative_support": 2090,
+          "auc": 0.9232057416267943
+        },
+        {
+          "class_name": "STACH",
+          "positive_support": 82,
+          "negative_support": 2016,
+          "auc": 0.9096798780487804
+        },
+        {
+          "class_name": "SARRH",
+          "positive_support": 77,
+          "negative_support": 2021,
+          "auc": 0.8533386455207336
+        },
+        {
+          "class_name": "SBRAD",
+          "positive_support": 64,
+          "negative_support": 2034,
+          "auc": 0.828017453294002
+        },
+        {
+          "class_name": "TRIGU",
+          "positive_support": 2,
+          "negative_support": 2096,
+          "auc": 0.976145038167939
+        },
+        {
+          "class_name": "AFIB",
+          "positive_support": 152,
+          "negative_support": 1946,
+          "auc": 0.9477318521122949
+        },
+        {
+          "class_name": "SR",
+          "positive_support": 1674,
+          "negative_support": 424,
+          "auc": 0.8515588016500981
+        },
+        {
+          "class_name": "SVTAC",
+          "positive_support": 3,
+          "negative_support": 2095,
+          "auc": 0.9815433571996818
+        },
+        {
+          "class_name": "PSVT",
+          "positive_support": 2,
+          "negative_support": 2096,
+          "auc": 0.9909351145038168
+        },
+        {
+          "class_name": "AFLT",
+          "positive_support": 7,
+          "negative_support": 2091,
+          "auc": 0.9521759923481588
+        },
+        {
+          "class_name": "PACE",
+          "positive_support": 28,
+          "negative_support": 2070,
+          "auc": 0.9714113181504486
+        }
+      ],
+      "macro_auc": 0.91394251950222,
+      "maximum_per_class_auc_difference": 1.1102230246251565e-16,
+      "macro_auc_difference": 0.0,
+      "tolerance": 1e-12,
+      "checks": {
+        "sample_count_matches_csv": true,
+        "ecg_id_has_no_duplicates": true,
+        "ecg_id_matches_csv_in_order": true,
+        "labels_match_csv_elementwise": true,
+        "class_names_match_csv_in_order": true,
+        "all_samples_completed": true,
+        "scores_are_finite": true,
+        "scores_in_zero_one": true,
+        "evidence_recomputes_to_saved_scores": true,
+        "per_class_auc_matches_saved_under_1e-12": true,
+        "macro_auc_matches_saved_under_1e-12": true
+      }
+    },
+    "form": {
+      "status": "passed",
+      "task": "form",
+      "n_samples": 880,
+      "n_classes": 19,
+      "class_names": [
+        "PAC",
+        "DIG",
+        "HVOLT",
+        "STD",
+        "LPR",
+        "QWAVE",
+        "VCLVH",
+        "NDT",
+        "TAB",
+        "LOWT",
+        "ABQRS",
+        "LNGQT",
+        "PRC(S)",
+        "NT",
+        "STE",
+        "NST",
+        "PVC",
+        "INVT",
+        "LVOLT"
+      ],
+      "per_class": [
+        {
+          "class_name": "PAC",
+          "positive_support": 40,
+          "negative_support": 840,
+          "auc": 0.8893154761904762
+        },
+        {
+          "class_name": "DIG",
+          "positive_support": 18,
+          "negative_support": 862,
+          "auc": 0.8604021655065739
+        },
+        {
+          "class_name": "HVOLT",
+          "positive_support": 6,
+          "negative_support": 874,
+          "auc": 0.6188024408848207
+        },
+        {
+          "class_name": "STD",
+          "positive_support": 101,
+          "negative_support": 779,
+          "auc": 0.6518511928214644
+        },
+        {
+          "class_name": "LPR",
+          "positive_support": 34,
+          "negative_support": 846,
+          "auc": 0.9291823112223612
+        },
+        {
+          "class_name": "QWAVE",
+          "positive_support": 55,
+          "negative_support": 825,
+          "auc": 0.732099173553719
+        },
+        {
+          "class_name": "VCLVH",
+          "positive_support": 87,
+          "negative_support": 793,
+          "auc": 0.6372135495934252
+        },
+        {
+          "class_name": "NDT",
+          "positive_support": 182,
+          "negative_support": 698,
+          "auc": 0.6878522623508296
+        },
+        {
+          "class_name": "TAB",
+          "positive_support": 3,
+          "negative_support": 877,
+          "auc": 0.863549980995819
+        },
+        {
+          "class_name": "LOWT",
+          "positive_support": 44,
+          "negative_support": 836,
+          "auc": 0.6642561983471075
+        },
+        {
+          "class_name": "ABQRS",
+          "positive_support": 322,
+          "negative_support": 558,
+          "auc": 0.6581429907166232
+        },
+        {
+          "class_name": "LNGQT",
+          "positive_support": 11,
+          "negative_support": 869,
+          "auc": 0.7560414269275029
+        },
+        {
+          "class_name": "PRC(S)",
+          "positive_support": 1,
+          "negative_support": 879,
+          "auc": 0.8987485779294653
+        },
+        {
+          "class_name": "NT",
+          "positive_support": 42,
+          "negative_support": 838,
+          "auc": 0.6716104102738949
+        },
+        {
+          "class_name": "STE",
+          "positive_support": 3,
+          "negative_support": 877,
+          "auc": 0.8365640440896998
+        },
+        {
+          "class_name": "NST",
+          "positive_support": 77,
+          "negative_support": 803,
+          "auc": 0.6664294609500089
+        },
+        {
+          "class_name": "PVC",
+          "positive_support": 114,
+          "negative_support": 766,
+          "auc": 0.9808872703953094
+        },
+        {
+          "class_name": "INVT",
+          "positive_support": 29,
+          "negative_support": 851,
+          "auc": 0.8541269905587746
+        },
+        {
+          "class_name": "LVOLT",
+          "positive_support": 18,
+          "negative_support": 862,
+          "auc": 0.5928718741943799
+        }
+      ],
+      "macro_auc": 0.7605235682895924,
+      "maximum_per_class_auc_difference": 0.0,
+      "macro_auc_difference": 0.0,
+      "tolerance": 1e-12,
+      "checks": {
+        "sample_count_matches_csv": true,
+        "ecg_id_has_no_duplicates": true,
+        "ecg_id_matches_csv_in_order": true,
+        "labels_match_csv_elementwise": true,
+        "class_names_match_csv_in_order": true,
+        "all_samples_completed": true,
+        "scores_are_finite": true,
+        "scores_in_zero_one": true,
+        "evidence_recomputes_to_saved_scores": true,
+        "per_class_auc_matches_saved_under_1e-12": true,
+        "macro_auc_matches_saved_under_1e-12": true
+      }
+    }
+  },
+  "generated_at": "2026-07-27T16:43:42.223319+08:00",
+  "status": "passed"
+}

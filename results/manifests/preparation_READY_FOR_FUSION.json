@@ -1,0 +1,49 @@
+{
+  "status": "READY_FOR_FUSION",
+  "ready_for_fusion_training": true,
+  "generated_at": "2026-07-27T18:11:50.180506+08:00",
+  "models_trained_in_this_stage": [],
+  "hyperparameter_search_performed": false,
+  "downloads_performed": [],
+  "new_packages_installed": [],
+  "independent_validation": "passed",
+  "tasks": {
+    "super_class": {
+      "ready_for_fusion_training": true,
+      "fusion_file": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\super_class\\fusion_data.h5",
+      "fusion_file_sha256": "54A5D85C8AE45DFA6896E390BA0891167E6C3248611C9A448BC5241F700E4856",
+      "failed_samples": 0,
+      "excluded_classes": [],
+      "caveat": null
+    },
+    "rhythm": {
+      "ready_for_fusion_training": true,
+      "fusion_file": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\rhythm\\fusion_data.h5",
+      "fusion_file_sha256": "2512B21D565CCB379B2A0A382D8FDE861D9197AF06AC8F5A6CD04A9ED285BE86",
+      "failed_samples": 0,
+      "excluded_classes": [],
+      "caveat": null
+    },
+    "form": {
+      "ready_for_fusion_training": true,
+      "fusion_file": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\form\\fusion_data.h5",
+      "fusion_file_sha256": "383EC99AF83E5A7DD397B9D4C678399B86AF7106D58712F9C3F9A948E653A9CB",
+      "failed_samples": 0,
+      "excluded_classes": [],
+      "caveat": null
+    },
+    "sub_class_official22": {
+      "ready_for_fusion_training": true,
+      "fusion_file": "D:\\programing files\\模型融合\\fusion_preparation\\fusion_datasets\\sub_class_official22\\fusion_data.h5",
+      "fusion_file_sha256": "9042E6BF878A7D82506AECB15E1805ABBE528DFFB224B1A353BB501673742E4F",
+      "failed_samples": 0,
+      "excluded_classes": [
+        "ISCA"
+      ],
+      "caveat": "22-class official-observation subset; not the 23-class paper task"
+    }
+  },
+  "unresolved_issues": [
+    "Official Expert-Reviewed observation text for ISCA remains unavailable; the full 23-class sub_class task remains blocked."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "FUSION_EXPERIMENT_COMPLETE": true,
+  "generated_at": "2026-07-28T00:00:54.231480+08:00",
+  "method": "Supervised MELP-ZETA Evidence-Guided Fusion",
+  "not_zero_shot_fusion": true,
+  "criteria": {
+    "four_task_input_validation": true,
+    "M0_through_M7_completed": true,
+    "M6_ablations_completed": true,
+    "three_seeds_completed": true,
+    "test_evaluation_once": true,
+    "validation_thresholds_used": true,
+    "independent_metric_recalculation": true,
+    "multiseed_summary": true,
+    "bootstrap_2000": true,
+    "input_fusion_data_unchanged": true,
+    "no_fake_data_or_metrics": true,
+    "sub_class_named_official22": true,
+    "supervised_method_label": true
+  },
+  "failed_runs": 0,
+  "primary_tables": {
+    "main": "D:\\programing files\\模型融合\\fusion_training\\paper_table_main.csv",
+    "ablations": "D:\\programing files\\模型融合\\fusion_training\\paper_table_ablations.csv",
+    "bootstrap": "D:\\programing files\\模型融合\\fusion_training\\bootstrap_comparisons.csv",
+    "all_runs": "D:\\programing files\\模型融合\\fusion_training\\run_level_results_and_efficiency.csv"
+  },
+  "unresolved_limitations": [
+    "The official Expert-Reviewed ISCA observation is unavailable; sub_class_official22 is not the full 23-class task."
+  ]
+}

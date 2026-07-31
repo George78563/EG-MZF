@@ -1,0 +1,87 @@
+{
+  "assets": [
+    {
+      "asset_name": "ZETA official best.pt",
+      "purpose": "strict ZETA reproduction and ZETA feature generation",
+      "expected_local_path": "external/ZETA/checkpoints/best.pt",
+      "source_project": "ZETA",
+      "source_url": null,
+      "sha256": "3698F51F1C0073C8DFFA69249C95B006F08BFBC51DA2AFD4939C1146C7071D01",
+      "size_bytes": 3956758572,
+      "required_for_stage": "ZETA reproduction and fusion preparation only",
+      "redistribution_allowed": false,
+      "included_in_release": false,
+      "reason_not_included": "Large checkpoint and no verified redistribution license."
+    },
+    {
+      "asset_name": "MELP Encoder model.safetensors",
+      "purpose": "MELP frozen feature extraction",
+      "expected_local_path": "external/MELP/model.safetensors",
+      "source_project": "MELP",
+      "source_url": "https://huggingface.co/fuyingw/MELP_Encoder",
+      "sha256": "EBD02D76E12C9740C32D596F3341FC04F4B6277D2BB7483302B47533DD00F10F",
+      "size_bytes": 131213666,
+      "required_for_stage": "MELP extraction only",
+      "redistribution_allowed": false,
+      "included_in_release": false,
+      "reason_not_included": "Model asset must be obtained from the upstream publisher."
+    },
+    {
+      "asset_name": "PTB-XL 1.0.3",
+      "purpose": "ECG input data",
+      "expected_local_path": "external/data/ptbxl",
+      "source_project": "PhysioNet",
+      "source_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "sha256": null,
+      "size_bytes": null,
+      "required_for_stage": "feature extraction and ZETA reproduction",
+      "redistribution_allowed": false,
+      "included_in_release": false,
+      "reason_not_included": "Dataset must be obtained under PhysioNet terms."
+    },
+    {
+      "asset_name": "Flan-T5 tokenizer and config small files",
+      "purpose": "offline construction/tokenization for ZETA",
+      "expected_local_path": "external/huggingface/google--flan-t5-base",
+      "source_project": "google/flan-t5-base",
+      "source_url": "https://huggingface.co/google/flan-t5-base",
+      "sha256": null,
+      "size_bytes": null,
+      "required_for_stage": "ZETA reproduction only",
+      "redistribution_allowed": false,
+      "included_in_release": false,
+      "reason_not_included": "External tokenizer/config assets; model weights are unnecessary and prohibited."
+    },
+    {
+      "asset_name": "Fusion feature HDF5 files",
+      "purpose": "training input for EG-MZF",
+      "expected_local_path": "external/fusion_preparation/fusion_datasets/{task}/fusion_data.h5",
+      "source_project": "local fusion preparation",
+      "source_url": null,
+      "sha256": {
+        "super_class": "54A5D85C8AE45DFA6896E390BA0891167E6C3248611C9A448BC5241F700E4856",
+        "rhythm": "2512B21D565CCB379B2A0A382D8FDE861D9197AF06AC8F5A6CD04A9ED285BE86",
+        "form": "383EC99AF83E5A7DD397B9D4C678399B86AF7106D58712F9C3F9A948E653A9CB",
+        "sub_class_official22": "9042E6BF878A7D82506AECB15E1805ABBE528DFFB224B1A353BB501673742E4F"
+      },
+      "size_bytes": null,
+      "required_for_stage": "fusion training",
+      "redistribution_allowed": false,
+      "included_in_release": false,
+      "reason_not_included": "Large derived per-sample feature files."
+    },
+    {
+      "asset_name": "132 trained fusion checkpoints",
+      "purpose": "per-run model state",
+      "expected_local_path": "external/fusion_training/{task}/{model}/seed_{seed}/best_model.pt",
+      "source_project": "EG-MZF experiment",
+      "source_url": null,
+      "sha256": null,
+      "size_bytes": 85461840,
+      "required_for_stage": "optional checkpoint-level audit",
+      "redistribution_allowed": true,
+      "included_in_release": false,
+      "reason_not_included": "Excluded as a checkpoint collection; metrics and efficiency records are included."
+    }
+  ]
+}

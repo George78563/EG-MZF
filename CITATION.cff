@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below after replacing TODO fields."
+title: "MELP-ZETA Evidence-Guided Fusion"
+type: software
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+version: "TODO"
+date-released: "TODO"
+repository-code: "TODO"
+abstract: "Supervised Evidence-Guided Fusion with Frozen MELP and ZETA Features."
+keywords:
+  - electrocardiogram
+  - multimodal learning
+  - evidence-guided fusion
+  - PTB-XL

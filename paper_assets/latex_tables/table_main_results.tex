@@ -1,0 +1,45 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Main frozen-feature fusion results.}
+\label{tab:main-results}
+\begin{tabular}{llllll}
+\toprule
+Task & Model & Macro AUROC & Macro AUPRC & Macro F1 & Macro Accuracy \\
+\midrule
+super\_class & M0\_zeta\_raw & 0.7496 (single deterministic result) & 0.4798 (single deterministic result) & 0.4827 (single deterministic result) & 0.6804 (single deterministic result) \\
+rhythm & M0\_zeta\_raw & 0.9139 (single deterministic result) & 0.2737 (single deterministic result) & 0.1457 (single deterministic result) & 0.5537 (single deterministic result) \\
+form & M0\_zeta\_raw & 0.7605 (single deterministic result) & 0.1881 (single deterministic result) & 0.1621 (single deterministic result) & 0.5057 (single deterministic result) \\
+sub\_class\_official22 & M0\_zeta\_raw & 0.8067 (single deterministic result) & 0.2035 (single deterministic result) & 0.1526 (single deterministic result) & 0.5086 (single deterministic result) \\
+super\_class & M1\_melp\_global & 0.8998 $\pm$ 0.0002 & 0.7639 $\pm$ 0.0003 & 0.7071 $\pm$ 0.0005 & 0.8627 $\pm$ 0.0016 \\
+super\_class & M2\_melp\_global\_beat & 0.9111 $\pm$ 0.0003 & 0.7876 $\pm$ 0.0024 & 0.7185 $\pm$ 0.0043 & 0.8710 $\pm$ 0.0014 \\
+super\_class & M3\_zeta\_supervised & 0.7932 $\pm$ 0.0006 & 0.5399 $\pm$ 0.0018 & 0.5650 $\pm$ 0.0005 & 0.7531 $\pm$ 0.0022 \\
+super\_class & M4\_simple\_concat & 0.9115 $\pm$ 0.0006 & 0.7881 $\pm$ 0.0010 & 0.7210 $\pm$ 0.0024 & 0.8725 $\pm$ 0.0032 \\
+super\_class & M5\_global\_beat\_zeta & 0.9105 $\pm$ 0.0012 & 0.7856 $\pm$ 0.0029 & 0.7173 $\pm$ 0.0042 & 0.8712 $\pm$ 0.0002 \\
+super\_class & M6\_evidence\_gated & 0.9116 $\pm$ 0.0005 & 0.7875 $\pm$ 0.0010 & 0.7197 $\pm$ 0.0013 & 0.8741 $\pm$ 0.0043 \\
+super\_class & M7\_dual\_ecg\_embedding & 0.9134 $\pm$ 0.0004 & 0.7915 $\pm$ 0.0022 & 0.7197 $\pm$ 0.0026 & 0.8746 $\pm$ 0.0008 \\
+rhythm & M1\_melp\_global & 0.9681 $\pm$ 0.0003 & 0.5788 $\pm$ 0.0039 & 0.5075 $\pm$ 0.0064 & 0.9826 $\pm$ 0.0004 \\
+rhythm & M2\_melp\_global\_beat & 0.9745 $\pm$ 0.0042 & 0.6464 $\pm$ 0.0040 & 0.5234 $\pm$ 0.0105 & 0.9836 $\pm$ 0.0009 \\
+rhythm & M3\_zeta\_supervised & 0.9155 $\pm$ 0.0028 & 0.3799 $\pm$ 0.0380 & 0.3644 $\pm$ 0.0224 & 0.9552 $\pm$ 0.0082 \\
+rhythm & M4\_simple\_concat & 0.9764 $\pm$ 0.0011 & 0.6429 $\pm$ 0.0153 & 0.5380 $\pm$ 0.0192 & 0.9838 $\pm$ 0.0003 \\
+rhythm & M5\_global\_beat\_zeta & 0.9741 $\pm$ 0.0016 & 0.6522 $\pm$ 0.0045 & 0.5301 $\pm$ 0.0170 & 0.9835 $\pm$ 0.0015 \\
+rhythm & M6\_evidence\_gated & 0.9758 $\pm$ 0.0023 & 0.6413 $\pm$ 0.0079 & 0.4958 $\pm$ 0.0231 & 0.9843 $\pm$ 0.0003 \\
+rhythm & M7\_dual\_ecg\_embedding & 0.9775 $\pm$ 0.0009 & 0.6641 $\pm$ 0.0112 & 0.5733 $\pm$ 0.0299 & 0.9856 $\pm$ 0.0007 \\
+form & M1\_melp\_global & 0.8522 $\pm$ 0.0010 & 0.3248 $\pm$ 0.0037 & 0.3395 $\pm$ 0.0059 & 0.8919 $\pm$ 0.0008 \\
+form & M2\_melp\_global\_beat & 0.8615 $\pm$ 0.0025 & 0.3383 $\pm$ 0.0055 & 0.3265 $\pm$ 0.0125 & 0.8990 $\pm$ 0.0140 \\
+form & M3\_zeta\_supervised & 0.7357 $\pm$ 0.0100 & 0.2364 $\pm$ 0.0024 & 0.2509 $\pm$ 0.0087 & 0.8079 $\pm$ 0.0042 \\
+form & M4\_simple\_concat & 0.8609 $\pm$ 0.0001 & 0.3425 $\pm$ 0.0020 & 0.3371 $\pm$ 0.0162 & 0.8980 $\pm$ 0.0118 \\
+form & M5\_global\_beat\_zeta & 0.8581 $\pm$ 0.0120 & 0.3402 $\pm$ 0.0095 & 0.3320 $\pm$ 0.0129 & 0.8932 $\pm$ 0.0053 \\
+form & M6\_evidence\_gated & 0.8632 $\pm$ 0.0056 & 0.3432 $\pm$ 0.0051 & 0.3426 $\pm$ 0.0205 & 0.8852 $\pm$ 0.0070 \\
+form & M7\_dual\_ecg\_embedding & 0.8672 $\pm$ 0.0016 & 0.3461 $\pm$ 0.0058 & 0.3357 $\pm$ 0.0138 & 0.9046 $\pm$ 0.0086 \\
+sub\_class\_official22 & M1\_melp\_global & 0.9218 $\pm$ 0.0010 & 0.4486 $\pm$ 0.0023 & 0.4198 $\pm$ 0.0023 & 0.9535 $\pm$ 0.0013 \\
+sub\_class\_official22 & M2\_melp\_global\_beat & 0.9236 $\pm$ 0.0031 & 0.4721 $\pm$ 0.0022 & 0.4528 $\pm$ 0.0098 & 0.9537 $\pm$ 0.0026 \\
+sub\_class\_official22 & M3\_zeta\_supervised & 0.8431 $\pm$ 0.0077 & 0.3449 $\pm$ 0.0006 & 0.3423 $\pm$ 0.0029 & 0.9211 $\pm$ 0.0069 \\
+sub\_class\_official22 & M4\_simple\_concat & 0.9249 $\pm$ 0.0032 & 0.4720 $\pm$ 0.0172 & 0.4547 $\pm$ 0.0280 & 0.9549 $\pm$ 0.0015 \\
+sub\_class\_official22 & M5\_global\_beat\_zeta & 0.9246 $\pm$ 0.0029 & 0.4707 $\pm$ 0.0146 & 0.4472 $\pm$ 0.0230 & 0.9552 $\pm$ 0.0021 \\
+sub\_class\_official22 & M6\_evidence\_gated & 0.9251 $\pm$ 0.0006 & 0.4792 $\pm$ 0.0110 & 0.4521 $\pm$ 0.0056 & 0.9545 $\pm$ 0.0021 \\
+sub\_class\_official22 & M7\_dual\_ecg\_embedding & 0.9242 $\pm$ 0.0030 & 0.4744 $\pm$ 0.0028 & 0.4558 $\pm$ 0.0059 & 0.9559 $\pm$ 0.0004 \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{0.98\linewidth}\footnotesize Values are mean $\pm$ sample standard deviation over three seeds; M0 is deterministic. No values are bolded because numerical rank alone does not establish statistical significance. Sub-class Official22 excludes ISCA.\end{minipage}
+\end{table*}

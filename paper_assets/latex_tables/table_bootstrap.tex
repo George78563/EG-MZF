@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Paired bootstrap comparisons against the M6 ensemble.}
+\label{tab:bootstrap}
+\begin{tabular}{llll}
+\toprule
+Task & Comparator & $\textbackslash\{\}Delta$ AUROC [95\textbackslash\{\}\% CI] & Two-sided $p$ \\
+\midrule
+super\_class & M1\_melp\_global\_3seed\_ensemble\_mean & 0.0131 [0.0095, 0.0170]* & 0.0010 \\
+super\_class & M2\_melp\_global\_beat\_3seed\_ensemble\_mean & 0.0002 [-0.0010, 0.0014] & 0.7676 \\
+super\_class & M4\_simple\_concat\_3seed\_ensemble\_mean & 0.0001 [-0.0009, 0.0012] & 0.8326 \\
+super\_class & M5\_global\_beat\_zeta\_3seed\_ensemble\_mean & -0.0001 [-0.0014, 0.0013] & 0.9185 \\
+super\_class & M0\_zeta\_raw & 0.1633 [0.1518, 0.1759]* & 0.0010 \\
+rhythm & M1\_melp\_global\_3seed\_ensemble\_mean & 0.0091 [0.0060, 0.0126]* & 0.0010 \\
+rhythm & M2\_melp\_global\_beat\_3seed\_ensemble\_mean & 0.0002 [-0.0015, 0.0024] & 0.9395 \\
+rhythm & M4\_simple\_concat\_3seed\_ensemble\_mean & 0.0001 [-0.0017, 0.0026] & 0.9835 \\
+rhythm & M5\_global\_beat\_zeta\_3seed\_ensemble\_mean & 0.0017 [-0.0015, 0.0071] & 0.5957 \\
+rhythm & M0\_zeta\_raw & 0.0632 [0.0488, 0.0789]* & 0.0010 \\
+form & M1\_melp\_global\_3seed\_ensemble\_mean & 0.0168 [0.0023, 0.0299]* & 0.0250 \\
+form & M2\_melp\_global\_beat\_3seed\_ensemble\_mean & 0.0017 [-0.0063, 0.0113] & 0.7686 \\
+form & M4\_simple\_concat\_3seed\_ensemble\_mean & 0.0052 [-0.0016, 0.0133] & 0.1539 \\
+form & M5\_global\_beat\_zeta\_3seed\_ensemble\_mean & 0.0048 [-0.0021, 0.0122] & 0.1829 \\
+form & M0\_zeta\_raw & 0.1083 [0.0755, 0.1418]* & 0.0010 \\
+sub\_class\_official22 & M1\_melp\_global\_3seed\_ensemble\_mean & 0.0049 [-0.0018, 0.0112] & 0.1629 \\
+sub\_class\_official22 & M2\_melp\_global\_beat\_3seed\_ensemble\_mean & -0.0017 [-0.0052, 0.0014] & 0.2779 \\
+sub\_class\_official22 & M4\_simple\_concat\_3seed\_ensemble\_mean & -0.0005 [-0.0028, 0.0018] & 0.6677 \\
+sub\_class\_official22 & M5\_global\_beat\_zeta\_3seed\_ensemble\_mean & -0.0020 [-0.0052, 0.0017] & 0.2719 \\
+sub\_class\_official22 & M0\_zeta\_raw & 0.1201 [0.1028, 0.1373]* & 0.0010 \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{0.98\linewidth}\footnotesize * denotes a 95\% percentile interval excluding zero. M6 versus M4 is not significant for any task. Each comparison uses 2,000 valid resamples.\end{minipage}
+\end{table*}

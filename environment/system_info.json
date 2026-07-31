@@ -1,0 +1,11 @@
+{
+  "python": "3.10.19",
+  "pytorch": "2.11.0.dev20260129+cu128",
+  "cuda": "12.8",
+  "cudnn": "9.10.2",
+  "original_experiment_gpu": "NVIDIA GeForce RTX 5090",
+  "same_gpu_required_for_offline_feature_training": false,
+  "operating_system": "Windows",
+  "new_packages_installed_during_packaging": [],
+  "downloads_performed_during_packaging": []
+}

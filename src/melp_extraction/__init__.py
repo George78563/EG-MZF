@@ -1,0 +1,1 @@
+"""MELP extraction adapters."""
